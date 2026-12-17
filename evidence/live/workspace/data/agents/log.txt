@@ -1,0 +1,2 @@
+An agent must pair every tool result with its original tool call ID.
+Do not append previous messages twice.

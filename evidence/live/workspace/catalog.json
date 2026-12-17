@@ -1,0 +1,111 @@
+{
+  "4cb9828b-cc8d-4dbb-9929-9df5c5463505": {
+    "document_id": "4cb9828b-cc8d-4dbb-9929-9df5c5463505",
+    "original_path": "input/brief.txt",
+    "content_hash": "bbe8b79a5e730420eb8dcab0c542c01999e24995d370329cf4f9d1622f26c8e3",
+    "indexing_status": "indexed",
+    "current_path": "data/search/brief.txt",
+    "category": "search",
+    "title": "Vector search ranks embeddings by similarity."
+  },
+  "db034c33-104c-443f-9274-bf02c17a9469": {
+    "document_id": "db034c33-104c-443f-9274-bf02c17a9469",
+    "original_path": "input/reading.md",
+    "content_hash": "edc5863ce11b7869c910c5eee3d3a5a064bd802a5d028b2191e2c5191f24d280",
+    "indexing_status": "indexed",
+    "current_path": "data/courses/reading.md",
+    "category": "courses",
+    "title": "Search evaluation"
+  },
+  "7e5f214b-8920-41fc-97a4-5fda6d274ccb": {
+    "document_id": "7e5f214b-8920-41fc-97a4-5fda6d274ccb",
+    "original_path": "input/a/notes.md",
+    "content_hash": "7ff51c27e40c6d6f6455a7b81f27ef4e03875031ccd060e0cd81c83f221024e9",
+    "indexing_status": "indexed",
+    "current_path": "data/courses/lexical.md",
+    "category": "courses",
+    "title": "Lexical search"
+  },
+  "7b6158d6-30db-4cac-8af9-070bda166bd7": {
+    "document_id": "7b6158d6-30db-4cac-8af9-070bda166bd7",
+    "original_path": "input/plan.txt",
+    "content_hash": "ee4b2825a0f9d1dcbc2c92d7387f52c9becb8d90987df2cc70b4af681fcb58f4",
+    "indexing_status": "unindexed",
+    "current_path": "data/agents/plan.txt",
+    "category": "agents",
+    "title": "A ReAct agent uses tools and reads observations before choosing the next action."
+  },
+  "84addaca-0ba5-4c33-a07a-72a61ac7f4cc": {
+    "document_id": "84addaca-0ba5-4c33-a07a-72a61ac7f4cc",
+    "original_path": "input/log.txt",
+    "content_hash": "e2e26faf8f460c6c172ef7133b8235b42fc817253c9a134f6428edc2eb62d255",
+    "indexing_status": "unindexed",
+    "current_path": "data/agents/log.txt",
+    "category": "agents",
+    "title": "An agent must pair every tool result with its original tool call ID."
+  },
+  "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b": {
+    "document_id": "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b",
+    "original_path": "input/b/notes.md",
+    "content_hash": "dca3d3cbf619129b3c0c5f1dbd66f4c29408b677bc42c4fd4f4e517dc70ba52c",
+    "indexing_status": "unindexed",
+    "current_path": "data/agents/notes.md",
+    "category": "agents",
+    "title": "Agent memory"
+  },
+  "65ab82b9-ad9a-4f8a-bf07-f443aedd918c": {
+    "document_id": "65ab82b9-ad9a-4f8a-bf07-f443aedd918c",
+    "original_path": "input/handout.md",
+    "content_hash": "48d121029e5eaf97249358bea59ef4b62966a344860f7f830cea2a0ce41f74b2",
+    "indexing_status": "unindexed",
+    "current_path": "data/workflows/handout.md",
+    "category": "workflows",
+    "title": "Workflow reliability"
+  },
+  "d06e2f8e-abf7-498a-981d-a425a9bc151a": {
+    "document_id": "d06e2f8e-abf7-498a-981d-a425a9bc151a",
+    "original_path": "input/meeting.txt",
+    "content_hash": "525517ebd7365b856639d5b6cd1e7894fcea84d4b1d65fcb63cb3fe78a57144d",
+    "indexing_status": "unindexed",
+    "current_path": "data/workflows/meeting.txt",
+    "category": "workflows",
+    "title": "Workflow workers poll a task queue."
+  },
+  "4ccfed4f-7e13-4e52-ad06-6c3689947757": {
+    "document_id": "4ccfed4f-7e13-4e52-ad06-6c3689947757",
+    "original_path": "input/mixed.md",
+    "content_hash": "f571eb174343366b62336cc301d219c13117180000eac1bd57ff2e459b1511eb",
+    "indexing_status": "unindexed",
+    "current_path": "data/workflows/mixed.md",
+    "category": "workflows",
+    "title": "Search or workflows?"
+  },
+  "85be60bf-a1f7-4765-826a-7cbe1f6f8a88": {
+    "document_id": "85be60bf-a1f7-4765-826a-7cbe1f6f8a88",
+    "original_path": "input/empty.txt",
+    "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "indexing_status": "empty",
+    "current_path": "data/review/empty.txt",
+    "category": "review",
+    "title": "empty",
+    "reason": "No nonempty source text"
+  },
+  "705d2875-9cf9-4821-9735-68669f1f179b": {
+    "document_id": "705d2875-9cf9-4821-9735-68669f1f179b",
+    "original_path": "input/card.md",
+    "content_hash": "009e8ac3433034aa20e7ee66f996921de86f4fa41dbe67530497dff2f506638d",
+    "indexing_status": "unindexed",
+    "current_path": "data/search/card.md",
+    "category": "search",
+    "title": "Search"
+  },
+  "93b2a196-f3dd-4832-b419-5af0793163ff": {
+    "document_id": "93b2a196-f3dd-4832-b419-5af0793163ff",
+    "original_path": "input/reminder.txt",
+    "content_hash": "34120843b6c844f44ef9ee156873738f61cb6ea5a52bde128a2809f372727ce8",
+    "indexing_status": "unindexed",
+    "current_path": "data/workflows/reminder.txt",
+    "category": "workflows",
+    "title": "Workflow timeouts stop retries from continuing indefinitely."
+  }
+}

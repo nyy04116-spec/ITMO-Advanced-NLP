@@ -1,0 +1,131 @@
+{
+  "model": "qwen3.8-27b",
+  "index": "itmo-live-f98026186986",
+  "stage": "finished",
+  "status": "checks_passed",
+  "checks": {
+    "pairs_1": true,
+    "organized": true,
+    "organization_skill": true,
+    "pairs_2": true,
+    "browse": true,
+    "pairs_3": true,
+    "followup_move": true,
+    "pairs_4": true,
+    "index_skill": true,
+    "sources_4": true,
+    "index_and_open": true,
+    "pairs_5": true,
+    "sources_5": true,
+    "repeat": true,
+    "pairs_6": true,
+    "sources_6": true,
+    "indexed_move": true,
+    "pairs_7": true,
+    "arrivals": true,
+    "pairs_8": true,
+    "sources_8": true,
+    "conflict": true,
+    "identity": true
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "calls": 24,
+      "successful_tools": [
+        "load_skill",
+        "ls",
+        "ls",
+        "ls",
+        "read",
+        "read",
+        "read",
+        "read",
+        "read",
+        "read",
+        "read",
+        "read",
+        "read",
+        "ls",
+        "move",
+        "move",
+        "move",
+        "move",
+        "move",
+        "move",
+        "move",
+        "move",
+        "move",
+        "move"
+      ]
+    },
+    {
+      "turn": 2,
+      "calls": 2,
+      "successful_tools": [
+        "ls",
+        "read"
+      ]
+    },
+    {
+      "turn": 3,
+      "calls": 2,
+      "successful_tools": [
+        "ls",
+        "move"
+      ]
+    },
+    {
+      "turn": 4,
+      "calls": 6,
+      "successful_tools": [
+        "load_skill",
+        "upsert_excerpts",
+        "upsert_excerpts",
+        "upsert_excerpts",
+        "search_excerpts",
+        "read"
+      ]
+    },
+    {
+      "turn": 5,
+      "calls": 4,
+      "successful_tools": [
+        "upsert_excerpts",
+        "upsert_excerpts",
+        "upsert_excerpts",
+        "search_excerpts"
+      ]
+    },
+    {
+      "turn": 6,
+      "calls": 4,
+      "successful_tools": [
+        "ls",
+        "move",
+        "search_excerpts",
+        "read"
+      ]
+    },
+    {
+      "turn": 7,
+      "calls": 7,
+      "successful_tools": [
+        "ls",
+        "read",
+        "read",
+        "ls",
+        "ls",
+        "move",
+        "move"
+      ]
+    },
+    {
+      "turn": 8,
+      "calls": 2,
+      "successful_tools": [
+        "ls"
+      ]
+    }
+  ]
+}

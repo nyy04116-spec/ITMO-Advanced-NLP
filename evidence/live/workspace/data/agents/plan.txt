@@ -1,0 +1,2 @@
+A ReAct agent uses tools and reads observations before choosing the next action.
+Stop when the question is answered or the step limit is reached.

@@ -1,0 +1,2 @@
+Vector search ranks embeddings by similarity.
+Cosine similarity compares directions rather than lengths.

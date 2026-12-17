@@ -1,0 +1,41 @@
+[
+  {
+    "document_id": "33eba9d1-acfd-48ac-8f7d-25e6d29d66ad",
+    "title": "Vector search ranks embeddings by similarity.",
+    "current_path": "data/search/brief.txt",
+    "category": "search",
+    "content_hash": "bbe8b79a5e730420eb8dcab0c542c01999e24995d370329cf4f9d1622f26c8e3",
+    "excerpt_id": "8733b74140459b98cacf4634b962443ea15cbe01d09641619acc0b7f116eac52",
+    "start_line": 1,
+    "end_line": 2,
+    "text": "Vector search ranks embeddings by similarity.\nCosine similarity compares directions rather than lengths.",
+    "indexed_at": "2026-12-17T15:38:28.752092+00:00",
+    "truncated": false
+  },
+  {
+    "document_id": "16d14e77-770d-46cc-a0e3-331e6909da77",
+    "title": "Search evaluation",
+    "current_path": "data/courses/reading.md",
+    "category": "courses",
+    "content_hash": "edc5863ce11b7869c910c5eee3d3a5a064bd802a5d028b2191e2c5191f24d280",
+    "excerpt_id": "b1a7a15d5d11265a33df1edb6db180ca0e8a487f58c5f03fb293cc3253ed6a78",
+    "start_line": 1,
+    "end_line": 3,
+    "text": "# Search evaluation\nRecall counts the fraction of relevant documents retrieved.\nPrecision measures relevant items among the results.",
+    "indexed_at": "2026-12-17T15:38:28.878657+00:00",
+    "truncated": false
+  },
+  {
+    "current_path": "data/courses/notes.md",
+    "indexed_at": "2026-12-17T15:38:28.615042+00:00",
+    "excerpt_id": "2683fd5c4399a7922117a2b527b743e554c7fa443ca10df2b2904d2b39a67d7c",
+    "start_line": 1,
+    "content_hash": "7ff51c27e40c6d6f6455a7b81f27ef4e03875031ccd060e0cd81c83f221024e9",
+    "text": "# Lexical search\nAn inverted index maps each term to a list of matching documents.\nBM25 ranks search results using term frequency and document length.",
+    "document_id": "43b2bed1-56cb-49ed-8259-0c40cad7b665",
+    "title": "Lexical search",
+    "category": "courses",
+    "end_line": 3,
+    "truncated": false
+  }
+]

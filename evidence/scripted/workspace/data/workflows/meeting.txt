@@ -1,0 +1,2 @@
+Workflow workers poll a task queue.
+A heartbeat records progress during long activities.

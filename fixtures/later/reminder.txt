@@ -1,0 +1,2 @@
+Workflow timeouts stop retries from continuing indefinitely.
+Record the failed attempt.
