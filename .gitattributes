@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+fixtures/** -text
+evidence/scripted/workspace/data/** -text
+evidence/live/workspace/data/** -text
