@@ -1,0 +1,38 @@
+{
+  "3d9f1732-5631-4e37-8570-d47ab0045017": {
+    "document_id": "3d9f1732-5631-4e37-8570-d47ab0045017",
+    "original_path": "input/b340d8359b6757e8/snapshots.md",
+    "content_hash": "136260d82aacdee96fac735e37e75d43ba8b0d2a3cfbd5c85ea0d1f2ce19a7fa",
+    "indexing_status": "indexed",
+    "current_path": "data/storage/snapshots.md",
+    "category": "storage",
+    "title": "Snapshot retention"
+  },
+  "1e3130fa-3640-4853-ac67-6e28e55902bd": {
+    "document_id": "1e3130fa-3640-4853-ac67-6e28e55902bd",
+    "original_path": "input/af0bd9cb1f1a6ad2/phrases.md",
+    "content_hash": "136d0469c4939201ac9886f2b60dec4a12c825a24b805ded004935ffb5913386",
+    "indexing_status": "indexed",
+    "current_path": "data/retrieval/phrases.md",
+    "category": "retrieval",
+    "title": "Exact phrase lookup"
+  },
+  "5e6970d3-f77c-471a-b38a-f98964ebd48e": {
+    "document_id": "5e6970d3-f77c-471a-b38a-f98964ebd48e",
+    "original_path": "input/6f6bf6bb36975442/restoration.md",
+    "content_hash": "f0e1797ab94f73146eaa29544d38c8d7cd96612376e93333197bc9eb3ac95b9d",
+    "indexing_status": "indexed",
+    "current_path": "data/storage/restoration.md",
+    "category": "storage",
+    "title": "Restore drills"
+  },
+  "3b43f20f-4de2-401b-9acf-19e99ad4834c": {
+    "document_id": "3b43f20f-4de2-401b-9acf-19e99ad4834c",
+    "original_path": "input/8f1c868ed6741f06/solar.md",
+    "content_hash": "1bc543aeaf2b65a55267bd40178d7a8081cb5e8646c93bd8da829e8ab6a49485",
+    "indexing_status": "indexed",
+    "current_path": "data/energy/solar.md",
+    "category": "energy",
+    "title": "Solar microgrids"
+  }
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "level": "L1",
+    "method": "grep",
+    "query": "ST-01",
+    "hit": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "text": "Snapshot retention (ST-01)",
+      "column": 21,
+      "structure_line": 1
+    },
+    "source": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "path": "data/storage/card-01.md",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "heading": "Snapshot retention (ST-01)",
+      "start_line": 1,
+      "end_line": 2,
+      "position": 1,
+      "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+    }
+  },
+  {
+    "level": "L1",
+    "method": "fulltext",
+    "query": "retention",
+    "hit": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "current_path": "data/storage/card-01.md",
+      "title": "Snapshot retention (ST-01)",
+      "text": "Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.\nST-01 snapshot retention: save durable conversation copies after each stage; expired snapshots cannot restore older edits.\nSnapshot retention (ST-01)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+      "score": 4.8868775
+    },
+    "source": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "path": "data/storage/card-01.md",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "heading": "Snapshot retention (ST-01)",
+      "start_line": 1,
+      "end_line": 2,
+      "position": 1,
+      "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+    }
+  },
+  {
+    "level": "L1",
+    "method": "vector",
+    "query": "keep a durable copy of the conversation after each successful step",
+    "hit": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "current_path": "data/storage/card-01.md",
+      "title": "Snapshot retention (ST-01)",
+      "text": "Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.\nST-01 snapshot retention: save durable conversation copies after each stage; expired snapshots cannot restore older edits.\nSnapshot retention (ST-01)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+      "score": 1.5135918
+    },
+    "source": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "path": "data/storage/card-01.md",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "heading": "Snapshot retention (ST-01)",
+      "start_line": 1,
+      "end_line": 2,
+      "position": 1,
+      "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+    }
+  },
+  {
+    "level": "L2",
+    "method": "grep",
+    "query": "ST-01",
+    "hit": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "text": "# Snapshot retention (ST-01)",
+      "column": 23,
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "start_line": 1,
+      "end_line": 1
+    },
+    "source": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "path": "data/storage/card-01.md",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "heading": "Snapshot retention (ST-01)",
+      "start_line": 1,
+      "end_line": 2,
+      "position": 1,
+      "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+    }
+  },
+  {
+    "level": "L2",
+    "method": "fulltext",
+    "query": "retention",
+    "hit": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "current_path": "data/storage/card-01.md",
+      "title": "Snapshot retention (ST-01)",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+      "start_line": 7,
+      "end_line": 8,
+      "text": "## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise.",
+      "score": 4.568931
+    },
+    "source": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "path": "data/storage/card-01.md",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+      "heading": "Policy",
+      "start_line": 7,
+      "end_line": 8,
+      "position": 4,
+      "text": "## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise."
+    }
+  },
+  {
+    "level": "L2",
+    "method": "vector",
+    "query": "keep a durable copy of the conversation after each successful step",
+    "hit": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "current_path": "data/storage/card-01.md",
+      "title": "Snapshot retention (ST-01)",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "start_line": 1,
+      "end_line": 2,
+      "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.",
+      "score": 1.6686859
+    },
+    "source": {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "path": "data/storage/card-01.md",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "heading": "Snapshot retention (ST-01)",
+      "start_line": 1,
+      "end_line": 2,
+      "position": 1,
+      "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+    }
+  }
+]

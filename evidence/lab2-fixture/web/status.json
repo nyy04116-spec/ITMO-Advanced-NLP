@@ -1,0 +1,864 @@
+{
+  "task_id": "test-7d796c8-web",
+  "thread_id": "test-7d796c8-web",
+  "kind": "web",
+  "goal": "Investigate storage options for LangGraph checkpoint persistence in Python. Compare backends and limitations using at least two different repository searches and five distinct relevant project READMEs. Refine a query after reading. Cite evidence IDs in square brackets. Explain uncertain claims and omissions.",
+  "baseline": false,
+  "provider": "fixture",
+  "actual_window": null,
+  "limits": {
+    "tokens": 460000,
+    "steps": 45,
+    "tools": 90,
+    "searches": 5,
+    "http": 16,
+    "bytes": 4000000,
+    "seconds": 900,
+    "window": 12000,
+    "output": 1152,
+    "margin": 384,
+    "preview": 1300,
+    "aggregate": 2600,
+    "retries": 1,
+    "model_timeout": 90,
+    "http_timeout": 15,
+    "tool_timeout": 65,
+    "redirects": 3,
+    "page_bytes": 450000
+  },
+  "usage": {
+    "tokens": 135352,
+    "steps": 13,
+    "tools": 12,
+    "http": 5,
+    "searches": 2,
+    "bytes": 22700,
+    "compactions": 3,
+    "peak": 11854,
+    "elapsed": 1.4679999999971187,
+    "restarts": 0
+  },
+  "status": "completed",
+  "reason": "",
+  "queries": [
+    {
+      "query": "checkpoint storage",
+      "status": "done",
+      "after_reads": 0,
+      "result": "678d5b490fde17377690b638"
+    },
+    {
+      "query": "storage limitations",
+      "status": "done",
+      "after_reads": 1,
+      "result": "678d5b490fde17377690b638"
+    }
+  ],
+  "queue": {
+    "U1": {
+      "title": "Fixture 0",
+      "url": "https://fixture.invalid/0",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "done",
+      "reason": "storage comparison",
+      "final_url": "https://fixture.invalid/0",
+      "body": "bddf29e652eb35863bae162e",
+      "content_hash": "bddf29e652eb35863bae162ee2bba1bcf15f23b573bc2389634e6a14e4692253"
+    },
+    "U2": {
+      "title": "Fixture 1",
+      "url": "https://fixture.invalid/1",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "done",
+      "reason": "storage comparison",
+      "final_url": "https://fixture.invalid/1",
+      "body": "94c77aca6fa76f8f7fdfecf2",
+      "content_hash": "94c77aca6fa76f8f7fdfecf2c3888da055e39a79e5bb59563fb9c5906909c7b0"
+    },
+    "U3": {
+      "title": "Fixture 2",
+      "url": "https://fixture.invalid/2",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "done",
+      "reason": "coverage",
+      "final_url": "https://fixture.invalid/2",
+      "body": "5f904248602e46b10e0cc27b",
+      "content_hash": "5f904248602e46b10e0cc27b105bc7f991cfb6848999ead083f912074a2e3d42"
+    },
+    "U4": {
+      "title": "Fixture 3",
+      "url": "https://fixture.invalid/3",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "done",
+      "reason": "coverage",
+      "final_url": "https://fixture.invalid/3",
+      "body": "ab811b79d1ccf3f73b15be5a",
+      "content_hash": "ab811b79d1ccf3f73b15be5acacec9e56a9a8a2ed020e32ddc5e35f5b3f7615b"
+    },
+    "U5": {
+      "title": "Fixture 4",
+      "url": "https://fixture.invalid/4",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "done",
+      "reason": "coverage",
+      "final_url": "https://fixture.invalid/4",
+      "body": "46799f853b7744d11b4c26b4",
+      "content_hash": "46799f853b7744d11b4c26b4dd1b3490bce0d58c0708f50af85532a5596b99b1"
+    },
+    "U6": {
+      "title": "Fixture 5",
+      "url": "https://fixture.invalid/5",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U7": {
+      "title": "Fixture 6",
+      "url": "https://fixture.invalid/6",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U8": {
+      "title": "Fixture 7",
+      "url": "https://fixture.invalid/7",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U9": {
+      "title": "Fixture 8",
+      "url": "https://fixture.invalid/8",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U10": {
+      "title": "Fixture 9",
+      "url": "https://fixture.invalid/9",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U11": {
+      "title": "Fixture 10",
+      "url": "https://fixture.invalid/10",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U12": {
+      "title": "Fixture 11",
+      "url": "https://fixture.invalid/11",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U13": {
+      "title": "Fixture 12",
+      "url": "https://fixture.invalid/12",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U14": {
+      "title": "Fixture 13",
+      "url": "https://fixture.invalid/13",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U15": {
+      "title": "Fixture 14",
+      "url": "https://fixture.invalid/14",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U16": {
+      "title": "Fixture 15",
+      "url": "https://fixture.invalid/15",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U17": {
+      "title": "Fixture 16",
+      "url": "https://fixture.invalid/16",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U18": {
+      "title": "Fixture 17",
+      "url": "https://fixture.invalid/17",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U19": {
+      "title": "Fixture 18",
+      "url": "https://fixture.invalid/18",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U20": {
+      "title": "Fixture 19",
+      "url": "https://fixture.invalid/19",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U21": {
+      "title": "Fixture 20",
+      "url": "https://fixture.invalid/20",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U22": {
+      "title": "Fixture 21",
+      "url": "https://fixture.invalid/21",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U23": {
+      "title": "Fixture 22",
+      "url": "https://fixture.invalid/22",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U24": {
+      "title": "Fixture 23",
+      "url": "https://fixture.invalid/23",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U25": {
+      "title": "Fixture 24",
+      "url": "https://fixture.invalid/24",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U26": {
+      "title": "Fixture 25",
+      "url": "https://fixture.invalid/25",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U27": {
+      "title": "Fixture 26",
+      "url": "https://fixture.invalid/26",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U28": {
+      "title": "Fixture 27",
+      "url": "https://fixture.invalid/27",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U29": {
+      "title": "Fixture 28",
+      "url": "https://fixture.invalid/28",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U30": {
+      "title": "Fixture 29",
+      "url": "https://fixture.invalid/29",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U31": {
+      "title": "Fixture 30",
+      "url": "https://fixture.invalid/30",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U32": {
+      "title": "Fixture 31",
+      "url": "https://fixture.invalid/31",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U33": {
+      "title": "Fixture 32",
+      "url": "https://fixture.invalid/32",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U34": {
+      "title": "Fixture 33",
+      "url": "https://fixture.invalid/33",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U35": {
+      "title": "Fixture 34",
+      "url": "https://fixture.invalid/34",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U36": {
+      "title": "Fixture 35",
+      "url": "https://fixture.invalid/35",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U37": {
+      "title": "Fixture 36",
+      "url": "https://fixture.invalid/36",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U38": {
+      "title": "Fixture 37",
+      "url": "https://fixture.invalid/37",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U39": {
+      "title": "Fixture 38",
+      "url": "https://fixture.invalid/38",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U40": {
+      "title": "Fixture 39",
+      "url": "https://fixture.invalid/39",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U41": {
+      "title": "Fixture 40",
+      "url": "https://fixture.invalid/40",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U42": {
+      "title": "Fixture 41",
+      "url": "https://fixture.invalid/41",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U43": {
+      "title": "Fixture 42",
+      "url": "https://fixture.invalid/42",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U44": {
+      "title": "Fixture 43",
+      "url": "https://fixture.invalid/43",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U45": {
+      "title": "Fixture 44",
+      "url": "https://fixture.invalid/44",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U46": {
+      "title": "Fixture 45",
+      "url": "https://fixture.invalid/45",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U47": {
+      "title": "Fixture 46",
+      "url": "https://fixture.invalid/46",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U48": {
+      "title": "Fixture 47",
+      "url": "https://fixture.invalid/47",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U49": {
+      "title": "Fixture 48",
+      "url": "https://fixture.invalid/48",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U50": {
+      "title": "Fixture 49",
+      "url": "https://fixture.invalid/49",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U51": {
+      "title": "Fixture 50",
+      "url": "https://fixture.invalid/50",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U52": {
+      "title": "Fixture 51",
+      "url": "https://fixture.invalid/51",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U53": {
+      "title": "Fixture 52",
+      "url": "https://fixture.invalid/52",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U54": {
+      "title": "Fixture 53",
+      "url": "https://fixture.invalid/53",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U55": {
+      "title": "Fixture 54",
+      "url": "https://fixture.invalid/54",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U56": {
+      "title": "Fixture 55",
+      "url": "https://fixture.invalid/55",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U57": {
+      "title": "Fixture 56",
+      "url": "https://fixture.invalid/56",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U58": {
+      "title": "Fixture 57",
+      "url": "https://fixture.invalid/57",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U59": {
+      "title": "Fixture 58",
+      "url": "https://fixture.invalid/58",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    },
+    "U60": {
+      "title": "Fixture 59",
+      "url": "https://fixture.invalid/59",
+      "snippet": "Teaching storage project",
+      "queries": [
+        "checkpoint storage",
+        "storage limitations"
+      ],
+      "status": "pending",
+      "reason": "Unselected at current coverage boundary"
+    }
+  },
+  "ranges": {},
+  "evidence": {
+    "E1": {
+      "source": "https://fixture.invalid/0",
+      "location": "lines 1-1, offset 0",
+      "quote": "Fixture fact for project 1",
+      "artifact_id": "bddf29e652eb35863bae162e",
+      "content_hash": "bddf29e652eb35863bae162ee2bba1bcf15f23b573bc2389634e6a14e4692253",
+      "source_id": "U1"
+    },
+    "E2": {
+      "source": "https://fixture.invalid/1",
+      "location": "lines 1-1, offset 0",
+      "quote": "Fixture fact for project 2",
+      "artifact_id": "94c77aca6fa76f8f7fdfecf2",
+      "content_hash": "94c77aca6fa76f8f7fdfecf2c3888da055e39a79e5bb59563fb9c5906909c7b0",
+      "source_id": "U2"
+    },
+    "E3": {
+      "source": "https://fixture.invalid/2",
+      "location": "lines 1-1, offset 0",
+      "quote": "Fixture fact for project 3",
+      "artifact_id": "5f904248602e46b10e0cc27b",
+      "content_hash": "5f904248602e46b10e0cc27b105bc7f991cfb6848999ead083f912074a2e3d42",
+      "source_id": "U3"
+    },
+    "E4": {
+      "source": "https://fixture.invalid/3",
+      "location": "lines 1-1, offset 0",
+      "quote": "Fixture fact for project 4",
+      "artifact_id": "ab811b79d1ccf3f73b15be5a",
+      "content_hash": "ab811b79d1ccf3f73b15be5acacec9e56a9a8a2ed020e32ddc5e35f5b3f7615b",
+      "source_id": "U4"
+    },
+    "E5": {
+      "source": "https://fixture.invalid/4",
+      "location": "lines 1-1, offset 0",
+      "quote": "Fixture fact for project 5",
+      "artifact_id": "46799f853b7744d11b4c26b4",
+      "content_hash": "46799f853b7744d11b4c26b4dd1b3490bce0d58c0708f50af85532a5596b99b1",
+      "source_id": "U5"
+    }
+  },
+  "summary": "{\"plan\":\"Discover, inspect, compare, cite\",\"decision\":\"\",\"coverage\":{\"queries\":[\"checkpoint storage\",\"storage limitations\"],\"read\":[\"U1\",\"U2\",\"U3\",\"U4\"],\"queue_size\":60},\"evidence\":{\"E1\":\"U1 Fixture 0 Fixture fact for project 1\",\"E2\":\"U2 Fixture 1 Fixture fact for project 2\",\"E3\":\"U3 Fixture 2 Fixture fact for project 3\",\"E4\":\"U4 Fixture 3 Fixture fact for project 4\"},\"open_questions\":[],\"recent\":[\"cite ok 03e76381030b65bcadcefd9a\",\"web_fetch ok 26da3b71954bea2ab9f162f6\",\"cite ok f8fab9dfe2c08222f2362a48\"]}",
+  "cut": 19,
+  "errors": [],
+  "answer": "Fixture coverage [E1] [E2] [E3] [E4] [E5].",
+  "plan": "Discover, inspect, compare, cite",
+  "observations": [
+    "web_search ok 5c9e291c8b985fd25602db15",
+    "web_fetch ok 16ba22b2122a5b29b7a6a91e",
+    "cite ok 48ce3a72d4ab31f1a7ea9597",
+    "web_search ok 5c9e291c8b985fd25602db15",
+    "web_fetch ok 44ecb3b616c23624af6cbc3f",
+    "cite ok 14c41f38118c89c96b0187b7",
+    "web_fetch ok 9d2069426708527d5bf46a0d",
+    "cite ok 03e76381030b65bcadcefd9a",
+    "web_fetch ok 26da3b71954bea2ab9f162f6",
+    "cite ok f8fab9dfe2c08222f2362a48",
+    "web_fetch ok 4cdba95bd2be151b0d547ab3",
+    "cite ok ed2ab945e2e4b3e86bfb2c7d"
+  ],
+  "files": {},
+  "attempts": 1,
+  "progress": "",
+  "open_questions": [],
+  "model": "fixture",
+  "frozen_scope": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "U11",
+    "U12",
+    "U13",
+    "U14",
+    "U15",
+    "U16",
+    "U17",
+    "U18",
+    "U19",
+    "U20",
+    "U21",
+    "U22",
+    "U23",
+    "U24",
+    "U25",
+    "U26",
+    "U27",
+    "U28",
+    "U29",
+    "U30",
+    "U31",
+    "U32",
+    "U33",
+    "U34",
+    "U35",
+    "U36",
+    "U37",
+    "U38",
+    "U39",
+    "U40",
+    "U41",
+    "U42",
+    "U43",
+    "U44",
+    "U45",
+    "U46",
+    "U47",
+    "U48",
+    "U49",
+    "U50",
+    "U51",
+    "U52",
+    "U53",
+    "U54",
+    "U55",
+    "U56",
+    "U57",
+    "U58",
+    "U59",
+    "U60"
+  ],
+  "artifact_count": 20
+}

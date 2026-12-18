@@ -1,0 +1,142 @@
+{
+  "47e71d52-4b5f-46ec-85b8-086f7e8c3840": {
+    "document_id": "47e71d52-4b5f-46ec-85b8-086f7e8c3840",
+    "content_hash": "136260d82aacdee96fac735e37e75d43ba8b0d2a3cfbd5c85ea0d1f2ce19a7fa",
+    "current_path": "data/storage/snapshots.md",
+    "category": "storage",
+    "title": "Snapshot retention",
+    "level": "L1",
+    "key": "47e71d52-4b5f-46ec-85b8-086f7e8c3840",
+    "description": "A snapshot stores the last confirmed application state for recovery.",
+    "summary": "Snapshot retention A snapshot stores the last confirmed application state for recovery.",
+    "text": "Snapshot retention\nA snapshot stores the last confirmed application state for recovery.\nSnapshot retention A snapshot stores the last confirmed application state for recovery.\nSnapshot retention\nRetention\nValidation",
+    "sections": [
+      {
+        "fragment_id": "47e71d52-4b5f-46ec-85b8-086f7e8c3840:0001",
+        "heading": "Snapshot retention",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      },
+      {
+        "fragment_id": "47e71d52-4b5f-46ec-85b8-086f7e8c3840:0002",
+        "heading": "Retention",
+        "start_line": 4,
+        "end_line": 5,
+        "position": 2
+      },
+      {
+        "fragment_id": "47e71d52-4b5f-46ec-85b8-086f7e8c3840:0003",
+        "heading": "Validation",
+        "start_line": 6,
+        "end_line": 7,
+        "position": 3
+      }
+    ]
+  },
+  "a64e2887-85b8-4c95-ab3a-e05ed1a292b9": {
+    "document_id": "a64e2887-85b8-4c95-ab3a-e05ed1a292b9",
+    "content_hash": "136d0469c4939201ac9886f2b60dec4a12c825a24b805ded004935ffb5913386",
+    "current_path": "data/retrieval/phrases.md",
+    "category": "retrieval",
+    "title": "Exact phrase lookup",
+    "level": "L1",
+    "key": "a64e2887-85b8-4c95-ab3a-e05ed1a292b9",
+    "description": "A positional index helps a search engine recover phrases in the original word order.",
+    "summary": "Exact phrase lookup A positional index helps a search engine recover phrases in the original word order.",
+    "text": "Exact phrase lookup\nA positional index helps a search engine recover phrases in the original word order.\nExact phrase lookup A positional index helps a search engine recover phrases in the original word order.\nExact phrase lookup\nQuery design\nTradeoff",
+    "sections": [
+      {
+        "fragment_id": "a64e2887-85b8-4c95-ab3a-e05ed1a292b9:0001",
+        "heading": "Exact phrase lookup",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      },
+      {
+        "fragment_id": "a64e2887-85b8-4c95-ab3a-e05ed1a292b9:0002",
+        "heading": "Query design",
+        "start_line": 4,
+        "end_line": 5,
+        "position": 2
+      },
+      {
+        "fragment_id": "a64e2887-85b8-4c95-ab3a-e05ed1a292b9:0003",
+        "heading": "Tradeoff",
+        "start_line": 6,
+        "end_line": 7,
+        "position": 3
+      }
+    ]
+  },
+  "6841032a-4d04-487d-9dbc-0a4ef3dcf561": {
+    "document_id": "6841032a-4d04-487d-9dbc-0a4ef3dcf561",
+    "content_hash": "f0e1797ab94f73146eaa29544d38c8d7cd96612376e93333197bc9eb3ac95b9d",
+    "current_path": "data/storage/restoration.md",
+    "category": "storage",
+    "title": "Restore drills",
+    "level": "L1",
+    "key": "6841032a-4d04-487d-9dbc-0a4ef3dcf561",
+    "description": "Recovery drills test whether saved application state can be restored.",
+    "summary": "Restore drills Recovery drills test whether saved application state can be restored.",
+    "text": "Restore drills\nRecovery drills test whether saved application state can be restored.\nRestore drills Recovery drills test whether saved application state can be restored.\nRestore drills\nRestore procedure\nFailure handling",
+    "sections": [
+      {
+        "fragment_id": "6841032a-4d04-487d-9dbc-0a4ef3dcf561:0001",
+        "heading": "Restore drills",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      },
+      {
+        "fragment_id": "6841032a-4d04-487d-9dbc-0a4ef3dcf561:0002",
+        "heading": "Restore procedure",
+        "start_line": 4,
+        "end_line": 5,
+        "position": 2
+      },
+      {
+        "fragment_id": "6841032a-4d04-487d-9dbc-0a4ef3dcf561:0003",
+        "heading": "Failure handling",
+        "start_line": 6,
+        "end_line": 7,
+        "position": 3
+      }
+    ]
+  },
+  "9e7799ae-c24f-47bf-b94a-1e40af638ef5": {
+    "document_id": "9e7799ae-c24f-47bf-b94a-1e40af638ef5",
+    "content_hash": "1bc543aeaf2b65a55267bd40178d7a8081cb5e8646c93bd8da829e8ab6a49485",
+    "current_path": "data/energy/solar.md",
+    "category": "energy",
+    "title": "Solar microgrids",
+    "level": "L1",
+    "key": "9e7799ae-c24f-47bf-b94a-1e40af638ef5",
+    "description": "Local solar generation and battery storage can supply an isolated electricity network.",
+    "summary": "Solar microgrids Local solar generation and battery storage can supply an isolated electricity network.",
+    "text": "Solar microgrids\nLocal solar generation and battery storage can supply an isolated electricity network.\nSolar microgrids Local solar generation and battery storage can supply an isolated electricity network.\nSolar microgrids\nDispatch\nMonitoring",
+    "sections": [
+      {
+        "fragment_id": "9e7799ae-c24f-47bf-b94a-1e40af638ef5:0001",
+        "heading": "Solar microgrids",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      },
+      {
+        "fragment_id": "9e7799ae-c24f-47bf-b94a-1e40af638ef5:0002",
+        "heading": "Dispatch",
+        "start_line": 4,
+        "end_line": 5,
+        "position": 2
+      },
+      {
+        "fragment_id": "9e7799ae-c24f-47bf-b94a-1e40af638ef5:0003",
+        "heading": "Monitoring",
+        "start_line": 6,
+        "end_line": 7,
+        "position": 3
+      }
+    ]
+  }
+}

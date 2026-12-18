@@ -1,0 +1,29 @@
+{
+  "fb4745a9-8dfa-52da-9f02-7d5ba3800e08": {
+    "document_id": "fb4745a9-8dfa-52da-9f02-7d5ba3800e08",
+    "original_path": "data/search/fieldbook.md",
+    "current_path": "data/search/fieldbook.md",
+    "category": "search",
+    "title": "fieldbook.md",
+    "content_hash": "47986d7ad2cddca56a7edf2f2351ee33afe0fdea616abdef8b64f41e4d37f18f",
+    "indexing_status": "unindexed"
+  },
+  "5fd08242-8a59-5d05-962e-3b288560e691": {
+    "document_id": "5fd08242-8a59-5d05-962e-3b288560e691",
+    "original_path": "data/search/review.md",
+    "current_path": "data/search/review.md",
+    "category": "search",
+    "title": "review.md",
+    "content_hash": "2d4127e0a49c5b9ac675b606f4919de6a59962e782df018c89ffaae197244893",
+    "indexing_status": "unindexed"
+  },
+  "1b682818-4520-5d8b-850b-5b1603e675df": {
+    "document_id": "1b682818-4520-5d8b-850b-5b1603e675df",
+    "original_path": "data/search/counterpoint.md",
+    "current_path": "data/search/counterpoint.md",
+    "category": "search",
+    "title": "counterpoint.md",
+    "content_hash": "d111c59d95e5445b5c84751a0335d2fb291779ef34b83df87892580728956de1",
+    "indexing_status": "unindexed"
+  }
+}

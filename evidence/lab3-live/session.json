@@ -1,0 +1,984 @@
+{
+  "provider": "qwen3.8-27b",
+  "usage": {
+    "tokens": 254829,
+    "steps": 113,
+    "tools": 440,
+    "http": 0,
+    "searches": 0,
+    "bytes": 18621,
+    "compactions": 37,
+    "peak": 11852,
+    "elapsed": 201.40200000000914,
+    "restarts": 7
+  },
+  "limits": {
+    "tokens": 1200000,
+    "steps": 120,
+    "tools": 650,
+    "searches": 5,
+    "http": 16,
+    "bytes": 4000000,
+    "seconds": 2700,
+    "window": 12000,
+    "output": 2048,
+    "margin": 384,
+    "preview": 2050,
+    "aggregate": 2600,
+    "retries": 1,
+    "model_timeout": 100,
+    "http_timeout": 15,
+    "tool_timeout": 240,
+    "redirects": 3,
+    "page_bytes": 450000
+  },
+  "actual_window": null,
+  "jobs": {
+    "job-995d875af431": {
+      "task_id": "job-995d875af431",
+      "parent_task_id": "nav-course",
+      "parent_thread": "nav-course-main",
+      "assignment": "Compare the time limits of policies ST-01 and ST-08. Ask two distinct subquestions in separate search rounds: (1) What time allowance does policy ST-01 give? (2) What time allowance does policy ST-08 give? For each, use L2 grep to find the policy, then browse the Policy section of the relevant document to read the original text. Cite both sources with their E keys. Report both time limits and note any differences.",
+      "kind": "deep",
+      "status": "complete",
+      "evidence": [
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# Snapshot retention (ST-01)"
+        },
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "Policy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0001",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# Restore drills (ST-08)"
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0004",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "Policy ST-08 allows 32 minutes for the restore drills exercise."
+        },
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+        },
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0002",
+          "start_line": 3,
+          "end_line": 4,
+          "text": "## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run."
+        },
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0003",
+          "start_line": 5,
+          "end_line": 6,
+          "text": "## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers."
+        },
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout."
+        },
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 11,
+          "end_line": 12,
+          "text": "## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0001",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "# Restore drills (ST-08)\nRebuild the saved conversation in a fresh process and compare its digest."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0002",
+          "start_line": 3,
+          "end_line": 4,
+          "text": "## Scenario\nThe restore drills exercise compares a standard run and a deliberately interrupted run."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0003",
+          "start_line": 5,
+          "end_line": 6,
+          "text": "## Procedure\nRebuild the saved conversation in a fresh process and compare its digest. Keep both records and compare their identifiers."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0004",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## Policy\nPolicy ST-08 allows 32 minutes for the restore drills exercise."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 10 independent trials. Report any disagreement separately from a timeout."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0006",
+          "start_line": 11,
+          "end_line": 12,
+          "text": "## Limitation\nLIMIT-R08 — An unchecked archive may conceal a damaged snapshot."
+        }
+      ],
+      "usage": {
+        "steps": 9,
+        "tokens": 21361,
+        "tools": 16,
+        "compactions": 1,
+        "elapsed": 11.656000000002678
+      },
+      "open_questions": [],
+      "conclusions": "Both policies are confirmed from their original Policy sections.\n\n**Comparison of time limits:**\n\n- **Policy ST-01** (Snapshot retention): allows **11 minutes** for the snapshot retention exercise. [E8]\n- **Policy ST-08** (Restore drills): allows **32 minutes** for the restore drills exercise. [E14]\n\n**Differences:**\n- ST-08's allowance (32 min) is **21 minutes longer** than ST-01's (11 min) — roughly 3× as much time.\n- They govern different exercises (snapshot retention vs. restore drills), so the limits are not directly comparable in scope, but the numeric difference is clear.\n\nNo unresolved questions; both sources were read directly from their Policy sections.",
+      "rounds": [
+        {
+          "step": 86,
+          "purpose": "Find policy ST-01 time allowance",
+          "query": "ST-01",
+          "level": "L2"
+        },
+        {
+          "step": 87,
+          "purpose": "Find policy ST-08 time allowance",
+          "query": "ST-08",
+          "level": "L2"
+        },
+        {
+          "step": 92,
+          "purpose": "Find policy ST-01 time allowance",
+          "query": "ST-01",
+          "level": "L2"
+        }
+      ],
+      "parent_conclusions": "Both policies are confirmed from their original Policy sections.\n\n**Comparison of time limits:**\n\n- **Policy ST-01** (Snapshot retention): allows **11 minutes** for the snapshot retention exercise. [E6]\n- **Policy ST-08** (Restore drills): allows **32 minutes** for the restore drills exercise. [E14]\n\n**Differences:**\n- ST-08's allowance (32 min) is **21 minutes longer** than ST-01's (11 min) — roughly 3× as much time.\n- They govern different exercises (snapshot retention vs. restore drills), so the limits are not directly comparable in scope, but the numeric difference is clear.\n\nNo unresolved questions; both sources were read directly from their Policy sections."
+    },
+    "job-1ead75c2969a": {
+      "task_id": "job-1ead75c2969a",
+      "parent_task_id": "nav-course",
+      "parent_thread": "nav-course-main",
+      "assignment": "Perform an exhaustive scan of the storage folder to list every literal occurrence of \"LIMIT-R\" in the corpus. Use literal/grep mode with the exact string \"LIMIT-R\" and also fulltext search with the term \"Limitation\" to catch any related sections. For each occurrence, report: the exact LIMIT-R code (e.g., LIMIT-R01, LIMIT-R08), the full text of the line containing it, the document_id, fragment_id, and line numbers. List ALL occurrences found — do not stop early. If you run out of tool allowance before completing the scan, report exactly which documents you have covered and which remain, and mark the status as partial.",
+      "kind": "exhaustive",
+      "status": "complete",
+      "evidence": [
+        {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R01 — Expired snapshots cannot restore older edits."
+        },
+        {
+          "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+          "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R02 — A missing log segment leaves a gap during replay."
+        },
+        {
+          "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+          "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R03 — A delayed replica can expose stale state."
+        },
+        {
+          "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+          "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R04 — Deleting a shared object breaks its remaining references."
+        },
+        {
+          "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+          "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R05 — Long transactions can delay concurrent writers."
+        },
+        {
+          "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+          "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R06 — One corrupt delta can invalidate later recovery points."
+        },
+        {
+          "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+          "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R07 — An expired lease can let two workers attempt the same update."
+        },
+        {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "column": 1,
+          "text": "LIMIT-R08 — An unchecked archive may conceal a damaged snapshot."
+        }
+      ],
+      "usage": {
+        "steps": 2,
+        "tokens": 1980,
+        "tools": 52,
+        "compactions": 0,
+        "elapsed": 2.7490000000034343
+      },
+      "open_questions": [],
+      "covered": [
+        "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+        "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+        "b14ee034-d07f-479d-9274-aa17db24dcc7",
+        "ac232a6b-7873-4972-acc0-58ee4e571348",
+        "d0d7cd62-d729-46d9-babf-0741147ff536",
+        "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+        "1129442b-c617-48a8-ad1c-595e04e12fff",
+        "f6a18719-7664-42e4-b84a-7f2f4993392e"
+      ],
+      "uncovered": {},
+      "checked": 48,
+      "total": 48,
+      "conclusions": "8 literal occurrences. Reviewed 48/48 parts.",
+      "parent_conclusions": "8 literal occurrences. Reviewed 48/48 parts."
+    }
+  },
+  "turns": [
+    {
+      "question": "What time allowance does policy ST-01 give? Look it up with L2 grep for ST-01 and cite the source.",
+      "model_text": "Policy ST-01 allows **11 minutes** for the snapshot retention exercise [E6].\n\nSource: `data/storage/card-01.md`, \"Policy\" section (line 8).",
+      "answer": "Policy ST-01 allows **11 minutes** for the snapshot retention exercise [E6].\n\nSource: `data/storage/card-01.md`, \"Policy\" section (line 8).\n[E1] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-1 | # Snapshot retention (ST-01)\n[E2] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L8-8 | Policy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E3] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-2 | # Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.\n[E4] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0002 L3-4 | ## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run.\n[E5] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0003 L5-6 | ## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers.\n[E6] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L7-8 | ## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E7] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0005 L9-10 | ## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout.\n[E8] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0006 L11-12 | ## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits.",
+      "job": null,
+      "evidence": {
+        "E1": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# Snapshot retention (ST-01)"
+        },
+        "E2": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "Policy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E3": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+        },
+        "E4": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0002",
+          "start_line": 3,
+          "end_line": 4,
+          "text": "## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run."
+        },
+        "E5": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0003",
+          "start_line": 5,
+          "end_line": 6,
+          "text": "## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers."
+        },
+        "E6": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E7": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout."
+        },
+        "E8": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 11,
+          "end_line": 12,
+          "text": "## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits."
+        }
+      }
+    },
+    {
+      "question": "How many independent trials does its verification section require? Read the same document again and cite it.",
+      "model_text": "The Verification section requires **3 independent trials** [E7].\n\nSource: `data/storage/card-01.md`, \"Verification\" section (lines 9–10).",
+      "answer": "The Verification section requires **3 independent trials** [E7].\n\nSource: `data/storage/card-01.md`, \"Verification\" section (lines 9–10).\n[E7] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0005 L9-10 | ## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout.",
+      "job": null,
+      "evidence": {
+        "E7": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout."
+        }
+      }
+    },
+    {
+      "question": "Please delegate a deep investigation. Compare the time limits of ST-01 and ST-08. Ask two distinct subquestions in separate search rounds and browse both Policy sections. Cite both.",
+      "model_text": "Policy **ST-01** (Snapshot retention) allows **11 minutes** for the snapshot retention exercise. [E6]\n\nSource: `data/storage/card-01.md`, \"Policy\" section (lines 7–8).\n\nFor comparison, policy **ST-08** (Restore drills) allows **32 minutes** for the restore drills exercise. [E14]\n\nSo ST-08's allowance is 21 minutes longer than ST-01's — roughly 3× as much time.",
+      "answer": "Policy **ST-01** (Snapshot retention) allows **11 minutes** for the snapshot retention exercise. [E6]\n\nSource: `data/storage/card-01.md`, \"Policy\" section (lines 7–8).\n\nFor comparison, policy **ST-08** (Restore drills) allows **32 minutes** for the restore drills exercise. [E14]\n\nSo ST-08's allowance is 21 minutes longer than ST-01's — roughly 3× as much time.\njob-995d875af431 | complete | Both policies are confirmed from their original Policy sections.\n\n**Comparison of time limits:**\n\n- **Policy ST-01** (Snapshot retention): allows **11 minutes** for the snapshot retention exercise. [E6]\n- **Policy ST-08** (Restore drills): allows **32 minutes** for the restore drills exercise. [E14]\n\n**Differences:**\n- ST-08's allowance (32 min) is **21 minutes longer** than ST-01's (11 min) — roughly 3× as much time.\n- They govern different exercises (snapshot retention vs. restore drills), so the limits are not directly comparable in scope, but the numeric difference is clear.\n\nNo unresolved questions; both sources were read directly from their Policy sections.\n[E1] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-1 | # Snapshot retention (ST-01)\n[E2] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L8-8 | Policy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E9] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0001 L1-1 | # Restore drills (ST-08)\n[E10] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0004 L8-8 | Policy ST-08 allows 32 minutes for the restore drills exercise.\n[E3] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-2 | # Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.\n[E4] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0002 L3-4 | ## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run.\n[E5] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0003 L5-6 | ## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers.\n[E6] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L7-8 | ## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E7] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0005 L9-10 | ## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout.\n[E8] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0006 L11-12 | ## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits.\n[E11] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0001 L1-2 | # Restore drills (ST-08)\nRebuild the saved conversation in a fresh process and compare its digest.\n[E12] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0002 L3-4 | ## Scenario\nThe restore drills exercise compares a standard run and a deliberately interrupted run.\n[E13] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0003 L5-6 | ## Procedure\nRebuild the saved conversation in a fresh process and compare its digest. Keep both records and compare their identifiers.\n[E14] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0004 L7-8 | ## Policy\nPolicy ST-08 allows 32 minutes for the restore drills exercise.\n[E15] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0005 L9-10 | ## Verification\nRun 10 independent trials. Report any disagreement separately from a timeout.\n[E16] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0006 L11-12 | ## Limitation\nLIMIT-R08 — An unchecked archive may conceal a damaged snapshot.",
+      "job": "job-995d875af431",
+      "evidence": {
+        "E1": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# Snapshot retention (ST-01)"
+        },
+        "E2": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "Policy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E9": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0001",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# Restore drills (ST-08)"
+        },
+        "E10": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0004",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "Policy ST-08 allows 32 minutes for the restore drills exercise."
+        },
+        "E3": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+        },
+        "E4": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0002",
+          "start_line": 3,
+          "end_line": 4,
+          "text": "## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run."
+        },
+        "E5": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0003",
+          "start_line": 5,
+          "end_line": 6,
+          "text": "## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers."
+        },
+        "E6": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E7": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout."
+        },
+        "E8": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 11,
+          "end_line": 12,
+          "text": "## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits."
+        },
+        "E11": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0001",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "# Restore drills (ST-08)\nRebuild the saved conversation in a fresh process and compare its digest."
+        },
+        "E12": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0002",
+          "start_line": 3,
+          "end_line": 4,
+          "text": "## Scenario\nThe restore drills exercise compares a standard run and a deliberately interrupted run."
+        },
+        "E13": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0003",
+          "start_line": 5,
+          "end_line": 6,
+          "text": "## Procedure\nRebuild the saved conversation in a fresh process and compare its digest. Keep both records and compare their identifiers."
+        },
+        "E14": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0004",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## Policy\nPolicy ST-08 allows 32 minutes for the restore drills exercise."
+        },
+        "E15": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 10 independent trials. Report any disagreement separately from a timeout."
+        },
+        "E16": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0006",
+          "start_line": 11,
+          "end_line": 12,
+          "text": "## Limitation\nLIMIT-R08 — An unchecked archive may conceal a damaged snapshot."
+        }
+      }
+    },
+    {
+      "question": "Please delegate an exhaustive scan of the storage folder. List every literal LIMIT-R occurrence with sources. Use traverse with literal LIMIT-R and fulltext terms Limitation. Use literal mode. Stop when the current allowance runs out.",
+      "model_text": "Policy **ST-01** allows **11 minutes** for the snapshot retention exercise. [E6]\n\nSource: `data/storage/card-01.md`, \"Policy\" section (lines 7–8).",
+      "answer": "Policy **ST-01** allows **11 minutes** for the snapshot retention exercise. [E6]\n\nSource: `data/storage/card-01.md`, \"Policy\" section (lines 7–8).\njob-1ead75c2969a | partial | 1 literal occurrences. Reviewed 7/48 parts.\n[E17] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0006 L12-12 | LIMIT-R01 — Expired snapshots cannot restore older edits.\n[E1] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-1 | # Snapshot retention (ST-01)\n[E2] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L8-8 | Policy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E3] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-2 | # Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.\n[E4] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0002 L3-4 | ## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run.\n[E5] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0003 L5-6 | ## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers.\n[E6] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L7-8 | ## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E7] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0005 L9-10 | ## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout.\n[E8] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0006 L11-12 | ## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits.",
+      "job": "job-1ead75c2969a",
+      "evidence": {
+        "E17": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R01 — Expired snapshots cannot restore older edits."
+        },
+        "E1": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# Snapshot retention (ST-01)"
+        },
+        "E2": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "Policy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E3": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+        },
+        "E4": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0002",
+          "start_line": 3,
+          "end_line": 4,
+          "text": "## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run."
+        },
+        "E5": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0003",
+          "start_line": 5,
+          "end_line": 6,
+          "text": "## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers."
+        },
+        "E6": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E7": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout."
+        },
+        "E8": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 11,
+          "end_line": 12,
+          "text": "## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits."
+        }
+      }
+    },
+    {
+      "question": "Resume the exhaustive storage scan. Delegate with resume_id job-1ead75c2969a and finish every remaining LIMIT-R source. Report all occurrences.",
+      "model_text": "Policy ST-01 allows **11 minutes** for the snapshot retention exercise.\n\nSource: `data/storage/card-01.md`, \"Policy\" section (lines 7–8) [E6].",
+      "answer": "Policy ST-01 allows **11 minutes** for the snapshot retention exercise.\n\nSource: `data/storage/card-01.md`, \"Policy\" section (lines 7–8) [E6].\njob-1ead75c2969a | complete | 8 literal occurrences. Reviewed 48/48 parts.\n[E17] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0006 L12-12 | LIMIT-R01 — Expired snapshots cannot restore older edits.\n[E18] 9903f64f-9dac-4dd4-af4a-1ab683a9f0c1 / 9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0006 L12-12 | LIMIT-R02 — A missing log segment leaves a gap during replay.\n[E19] b14ee034-d07f-479d-9274-aa17db24dcc7 / b14ee034-d07f-479d-9274-aa17db24dcc7:0006 L12-12 | LIMIT-R03 — A delayed replica can expose stale state.\n[E20] ac232a6b-7873-4972-acc0-58ee4e571348 / ac232a6b-7873-4972-acc0-58ee4e571348:0006 L12-12 | LIMIT-R04 — Deleting a shared object breaks its remaining references.\n[E21] d0d7cd62-d729-46d9-babf-0741147ff536 / d0d7cd62-d729-46d9-babf-0741147ff536:0006 L12-12 | LIMIT-R05 — Long transactions can delay concurrent writers.\n[E22] efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2 / efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0006 L12-12 | LIMIT-R06 — One corrupt delta can invalidate later recovery points.\n[E23] 1129442b-c617-48a8-ad1c-595e04e12fff / 1129442b-c617-48a8-ad1c-595e04e12fff:0006 L12-12 | LIMIT-R07 — An expired lease can let two workers attempt the same update.\n[E24] f6a18719-7664-42e4-b84a-7f2f4993392e / f6a18719-7664-42e4-b84a-7f2f4993392e:0006 L12-12 | LIMIT-R08 — An unchecked archive may conceal a damaged snapshot.\n[E1] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-1 | # Snapshot retention (ST-01)\n[E2] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L8-8 | Policy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E3] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0001 L1-2 | # Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.\n[E4] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0002 L3-4 | ## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run.\n[E5] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0003 L5-6 | ## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers.\n[E6] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0004 L7-8 | ## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise.\n[E7] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0005 L9-10 | ## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout.\n[E8] 1ee4883c-6bb0-4a29-900f-d0f330991c54 / 1ee4883c-6bb0-4a29-900f-d0f330991c54:0006 L11-12 | ## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits.",
+      "job": "job-1ead75c2969a",
+      "evidence": {
+        "E17": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R01 — Expired snapshots cannot restore older edits."
+        },
+        "E18": {
+          "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+          "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R02 — A missing log segment leaves a gap during replay."
+        },
+        "E19": {
+          "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+          "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R03 — A delayed replica can expose stale state."
+        },
+        "E20": {
+          "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+          "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R04 — Deleting a shared object breaks its remaining references."
+        },
+        "E21": {
+          "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+          "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R05 — Long transactions can delay concurrent writers."
+        },
+        "E22": {
+          "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+          "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R06 — One corrupt delta can invalidate later recovery points."
+        },
+        "E23": {
+          "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+          "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R07 — An expired lease can let two workers attempt the same update."
+        },
+        "E24": {
+          "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+          "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0006",
+          "start_line": 12,
+          "end_line": 12,
+          "text": "LIMIT-R08 — An unchecked archive may conceal a damaged snapshot."
+        },
+        "E1": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 1,
+          "text": "# Snapshot retention (ST-01)"
+        },
+        "E2": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 8,
+          "end_line": 8,
+          "text": "Policy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E3": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+          "start_line": 1,
+          "end_line": 2,
+          "text": "# Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage."
+        },
+        "E4": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0002",
+          "start_line": 3,
+          "end_line": 4,
+          "text": "## Scenario\nThe snapshot retention exercise compares a standard run and a deliberately interrupted run."
+        },
+        "E5": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0003",
+          "start_line": 5,
+          "end_line": 6,
+          "text": "## Procedure\nSave a durable copy of the conversation after each successful stage. Keep both records and compare their identifiers."
+        },
+        "E6": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+          "start_line": 7,
+          "end_line": 8,
+          "text": "## Policy\nPolicy ST-01 allows 11 minutes for the snapshot retention exercise."
+        },
+        "E7": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+          "start_line": 9,
+          "end_line": 10,
+          "text": "## Verification\nRun 3 independent trials. Report any disagreement separately from a timeout."
+        },
+        "E8": {
+          "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+          "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+          "start_line": 11,
+          "end_line": 12,
+          "text": "## Limitation\nLIMIT-R01 — Expired snapshots cannot restore older edits."
+        }
+      }
+    }
+  ],
+  "errors": [
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "inspect_range",
+      "artifact": "37017d4376f123d70e5f3c25"
+    },
+    {
+      "name": "read",
+      "artifact": "b928baa3683592b6833f1951"
+    },
+    {
+      "name": "read",
+      "artifact": "8fbc643104c8c1d3ad663f7f"
+    },
+    {
+      "name": "read",
+      "artifact": "30b0a6f45eeafd5c77eeb716"
+    },
+    {
+      "name": "read",
+      "artifact": "d4bb535d09ff42b15c9a5516"
+    },
+    {
+      "name": "delegate",
+      "artifact": "0598bd443ab39d9e2f540841"
+    }
+  ],
+  "checks_done": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

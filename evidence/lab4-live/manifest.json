@@ -1,0 +1,38 @@
+[
+  {
+    "document_id": "3b43f20f-4de2-401b-9acf-19e99ad4834c",
+    "current_path": "data/energy/solar.md",
+    "title": "Solar microgrids",
+    "content_hash": "1bc543aeaf2b65a55267bd40178d7a8081cb5e8646c93bd8da829e8ab6a49485",
+    "category": "energy",
+    "l1": "3b43f20f-4de2-401b-9acf-19e99ad4834c",
+    "fragments": 3
+  },
+  {
+    "document_id": "1e3130fa-3640-4853-ac67-6e28e55902bd",
+    "current_path": "data/retrieval/phrases.md",
+    "title": "Exact phrase lookup",
+    "content_hash": "136d0469c4939201ac9886f2b60dec4a12c825a24b805ded004935ffb5913386",
+    "category": "retrieval",
+    "l1": "1e3130fa-3640-4853-ac67-6e28e55902bd",
+    "fragments": 3
+  },
+  {
+    "document_id": "5e6970d3-f77c-471a-b38a-f98964ebd48e",
+    "current_path": "data/storage/restoration.md",
+    "title": "Restore drills",
+    "content_hash": "f0e1797ab94f73146eaa29544d38c8d7cd96612376e93333197bc9eb3ac95b9d",
+    "category": "storage",
+    "l1": "5e6970d3-f77c-471a-b38a-f98964ebd48e",
+    "fragments": 3
+  },
+  {
+    "document_id": "3d9f1732-5631-4e37-8570-d47ab0045017",
+    "current_path": "data/storage/snapshots.md",
+    "title": "Snapshot retention",
+    "content_hash": "136260d82aacdee96fac735e37e75d43ba8b0d2a3cfbd5c85ea0d1f2ce19a7fa",
+    "category": "storage",
+    "l1": "3d9f1732-5631-4e37-8570-d47ab0045017",
+    "fragments": 3
+  }
+]

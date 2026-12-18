@@ -1,0 +1,108 @@
+{
+  "baseline": {
+    "id": "test-7d796c8-base",
+    "model": "fixture",
+    "status": "paused",
+    "reason": "baseline context limit",
+    "usage": {
+      "tokens": 48543,
+      "steps": 5,
+      "tools": 5,
+      "http": 0,
+      "searches": 0,
+      "bytes": 0,
+      "compactions": 0,
+      "peak": 11921,
+      "elapsed": 1.0,
+      "restarts": 0
+    },
+    "evidence_facts": 3,
+    "answer_markers": {
+      "1": false,
+      "121": false,
+      "250": false,
+      "381": false,
+      "510": false
+    },
+    "evidence_count": 3,
+    "actual_window": null
+  },
+  "before_restart": {
+    "id": "test-7d796c8-local",
+    "model": "fixture",
+    "status": "paused",
+    "reason": "steps budget",
+    "usage": {
+      "tokens": 36622,
+      "steps": 4,
+      "tools": 4,
+      "http": 0,
+      "searches": 0,
+      "bytes": 0,
+      "compactions": 0,
+      "peak": 10777,
+      "elapsed": 0.9690000000009604,
+      "restarts": 0
+    },
+    "evidence_facts": 2,
+    "answer_markers": {
+      "1": false,
+      "121": false,
+      "250": false,
+      "381": false,
+      "510": false
+    },
+    "evidence_count": 2,
+    "actual_window": null
+  },
+  "harness": {
+    "id": "test-7d796c8-local",
+    "model": "fixture",
+    "status": "completed",
+    "reason": "",
+    "usage": {
+      "tokens": 100025,
+      "steps": 10,
+      "tools": 9,
+      "http": 0,
+      "searches": 0,
+      "bytes": 0,
+      "compactions": 2,
+      "peak": 11921,
+      "elapsed": 1.9840000000003783,
+      "restarts": 1
+    },
+    "evidence_facts": 5,
+    "answer_markers": {
+      "1": false,
+      "121": false,
+      "250": false,
+      "381": false,
+      "510": false
+    },
+    "evidence_count": 7,
+    "actual_window": null
+  },
+  "web": {
+    "id": "test-7d796c8-web",
+    "model": "fixture",
+    "status": "completed",
+    "reason": "",
+    "usage": {
+      "tokens": 135352,
+      "steps": 13,
+      "tools": 12,
+      "http": 5,
+      "searches": 2,
+      "bytes": 22700,
+      "compactions": 3,
+      "peak": 11854,
+      "elapsed": 1.4679999999971187,
+      "restarts": 0
+    },
+    "evidence_facts": 0,
+    "answer_markers": {},
+    "evidence_count": 5,
+    "actual_window": null
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "kind": "local",
+  "task": "course-a6bd6ba-local",
+  "evidence": [
+    {
+      "id": "E1",
+      "doc": "D1",
+      "path": "data/search/fieldbook.md",
+      "location": "page 1, line 2",
+      "line": 2,
+      "quote": "CONTROL The launch batch has 173 queries."
+    },
+    {
+      "id": "E2",
+      "doc": "D1",
+      "path": "data/search/fieldbook.md",
+      "location": "page 121, line 962",
+      "line": 962,
+      "quote": "CONTROL The lexical baseline uses a 41-term stop list."
+    },
+    {
+      "id": "E3",
+      "doc": "D1",
+      "path": "data/search/fieldbook.md",
+      "location": "page 250, line 1994",
+      "line": 1994,
+      "quote": "CONTROL The relevance panel rejected 29 duplicate answers."
+    },
+    {
+      "id": "E4",
+      "doc": "D1",
+      "path": "data/search/fieldbook.md",
+      "location": "page 381, line 3042",
+      "line": 3042,
+      "quote": "CONTROL The reranker is capped at 64 candidates."
+    },
+    {
+      "id": "E5",
+      "doc": "D1",
+      "path": "data/search/fieldbook.md",
+      "location": "page 510, line 4074",
+      "line": 4074,
+      "quote": "CONTROL The final audit requires two independent reviewers."
+    },
+    {
+      "id": "E6",
+      "doc": "D2",
+      "path": "data/search/review.md",
+      "location": "page 1, line 2",
+      "line": 2,
+      "quote": "The review group prefers lexical search for literal error codes. It reports weaker results for paraphrases. The benchmark excluded unseen terms."
+    },
+    {
+      "id": "E7",
+      "doc": "D3",
+      "path": "data/search/counterpoint.md",
+      "location": "page 1, line 2",
+      "line": 2,
+      "quote": "A second panel found dense search better for paraphrases, but it tested no error codes. Its claim of universal superiority is unsupported."
+    }
+  ],
+  "cases": [
+    {
+      "page": 1,
+      "first": 1,
+      "last": 8,
+      "method": "dense retrieval",
+      "topic": "course notes",
+      "n": 80,
+      "old": 28,
+      "new": 43
+    },
+    {
+      "page": 121,
+      "first": 961,
+      "last": 968,
+      "method": "dense retrieval",
+      "topic": "meeting minutes",
+      "n": 80,
+      "old": 62,
+      "new": 43
+    },
+    {
+      "page": 250,
+      "first": 1993,
+      "last": 2000,
+      "method": "BM25",
+      "topic": "book reviews",
+      "n": 80,
+      "old": 13,
+      "new": 22
+    },
+    {
+      "page": 381,
+      "first": 3041,
+      "last": 3048,
+      "method": "dense retrieval",
+      "topic": "API manuals",
+      "n": 80,
+      "old": 57,
+      "new": 63
+    },
+    {
+      "page": 510,
+      "first": 4073,
+      "last": 4080,
+      "method": "BM25",
+      "topic": "catalog entries",
+      "n": 80,
+      "old": 67,
+      "new": 42
+    }
+  ],
+  "pages": 510
+}

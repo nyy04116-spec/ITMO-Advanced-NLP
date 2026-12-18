@@ -1,0 +1,2137 @@
+{
+  "4cb9828b-cc8d-4dbb-9929-9df5c5463505": {
+    "document_id": "4cb9828b-cc8d-4dbb-9929-9df5c5463505",
+    "content_hash": "bbe8b79a5e730420eb8dcab0c542c01999e24995d370329cf4f9d1622f26c8e3",
+    "current_path": "data/search/brief.txt",
+    "category": "search",
+    "title": "Vector search ranks embeddings by similarity.",
+    "level": "L1",
+    "key": "4cb9828b-cc8d-4dbb-9929-9df5c5463505",
+    "description": "Vector search ranks embeddings by similarity.",
+    "summary": "Vector search ranks embeddings by similarity. Cosine similarity compares directions rather than lengths.",
+    "text": "Vector search ranks embeddings by similarity.\nVector search ranks embeddings by similarity.\nVector search ranks embeddings by similarity. Cosine similarity compares directions rather than lengths.\nVector search ranks embeddings by similarity.",
+    "sections": [
+      {
+        "fragment_id": "4cb9828b-cc8d-4dbb-9929-9df5c5463505:0001",
+        "heading": "Vector search ranks embeddings by similarity.",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      }
+    ]
+  },
+  "db034c33-104c-443f-9274-bf02c17a9469": {
+    "document_id": "db034c33-104c-443f-9274-bf02c17a9469",
+    "content_hash": "edc5863ce11b7869c910c5eee3d3a5a064bd802a5d028b2191e2c5191f24d280",
+    "current_path": "data/courses/reading.md",
+    "category": "courses",
+    "title": "Search evaluation",
+    "level": "L1",
+    "key": "db034c33-104c-443f-9274-bf02c17a9469",
+    "description": "Recall counts the fraction of relevant documents retrieved.",
+    "summary": "Search evaluation Recall counts the fraction of relevant documents retrieved. Precision measures relevant items among the results.",
+    "text": "Search evaluation\nRecall counts the fraction of relevant documents retrieved.\nSearch evaluation Recall counts the fraction of relevant documents retrieved. Precision measures relevant items among the results.\nSearch evaluation",
+    "sections": [
+      {
+        "fragment_id": "db034c33-104c-443f-9274-bf02c17a9469:0001",
+        "heading": "Search evaluation",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      }
+    ]
+  },
+  "7e5f214b-8920-41fc-97a4-5fda6d274ccb": {
+    "document_id": "7e5f214b-8920-41fc-97a4-5fda6d274ccb",
+    "content_hash": "7ff51c27e40c6d6f6455a7b81f27ef4e03875031ccd060e0cd81c83f221024e9",
+    "current_path": "data/courses/lexical.md",
+    "category": "courses",
+    "title": "Lexical search",
+    "level": "L1",
+    "key": "7e5f214b-8920-41fc-97a4-5fda6d274ccb",
+    "description": "An inverted index maps each term to a list of matching documents.",
+    "summary": "Lexical search An inverted index maps each term to a list of matching documents. BM25 ranks search results using term frequency and document length.",
+    "text": "Lexical search\nAn inverted index maps each term to a list of matching documents.\nLexical search An inverted index maps each term to a list of matching documents. BM25 ranks search results using term frequency and document length.\nLexical search",
+    "sections": [
+      {
+        "fragment_id": "7e5f214b-8920-41fc-97a4-5fda6d274ccb:0001",
+        "heading": "Lexical search",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      }
+    ]
+  },
+  "7b6158d6-30db-4cac-8af9-070bda166bd7": {
+    "document_id": "7b6158d6-30db-4cac-8af9-070bda166bd7",
+    "content_hash": "ee4b2825a0f9d1dcbc2c92d7387f52c9becb8d90987df2cc70b4af681fcb58f4",
+    "current_path": "data/agents/plan.txt",
+    "category": "agents",
+    "title": "A ReAct agent uses tools and reads observations before choosing the next action.",
+    "level": "L1",
+    "key": "7b6158d6-30db-4cac-8af9-070bda166bd7",
+    "description": "A ReAct agent uses tools and reads observations before choosing the next action.",
+    "summary": "A ReAct agent uses tools and reads observations before choosing the next action. Stop when the question is answered or the step limit is reached.",
+    "text": "A ReAct agent uses tools and reads observations before choosing the next action.\nA ReAct agent uses tools and reads observations before choosing the next action.\nA ReAct agent uses tools and reads observations before choosing the next action. Stop when the question is answered or the step limit is reached.\nA ReAct agent uses tools and reads observations before choosing the next action.",
+    "sections": [
+      {
+        "fragment_id": "7b6158d6-30db-4cac-8af9-070bda166bd7:0001",
+        "heading": "A ReAct agent uses tools and reads observations before choosing the next action.",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      }
+    ]
+  },
+  "84addaca-0ba5-4c33-a07a-72a61ac7f4cc": {
+    "document_id": "84addaca-0ba5-4c33-a07a-72a61ac7f4cc",
+    "content_hash": "e2e26faf8f460c6c172ef7133b8235b42fc817253c9a134f6428edc2eb62d255",
+    "current_path": "data/agents/log.txt",
+    "category": "agents",
+    "title": "An agent must pair every tool result with its original tool call ID.",
+    "level": "L1",
+    "key": "84addaca-0ba5-4c33-a07a-72a61ac7f4cc",
+    "description": "An agent must pair every tool result with its original tool call ID.",
+    "summary": "An agent must pair every tool result with its original tool call ID. Do not append previous messages twice.",
+    "text": "An agent must pair every tool result with its original tool call ID.\nAn agent must pair every tool result with its original tool call ID.\nAn agent must pair every tool result with its original tool call ID. Do not append previous messages twice.\nAn agent must pair every tool result with its original tool call ID.",
+    "sections": [
+      {
+        "fragment_id": "84addaca-0ba5-4c33-a07a-72a61ac7f4cc:0001",
+        "heading": "An agent must pair every tool result with its original tool call ID.",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      }
+    ]
+  },
+  "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b": {
+    "document_id": "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b",
+    "content_hash": "dca3d3cbf619129b3c0c5f1dbd66f4c29408b677bc42c4fd4f4e517dc70ba52c",
+    "current_path": "data/agents/notes.md",
+    "category": "agents",
+    "title": "Agent memory",
+    "level": "L1",
+    "key": "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b",
+    "description": "A checkpoint captures graph state between steps.",
+    "summary": "Agent memory A checkpoint captures graph state between steps. A thread ID lets the agent reopen an earlier conversation.",
+    "text": "Agent memory\nA checkpoint captures graph state between steps.\nAgent memory A checkpoint captures graph state between steps. A thread ID lets the agent reopen an earlier conversation.\nAgent memory",
+    "sections": [
+      {
+        "fragment_id": "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b:0001",
+        "heading": "Agent memory",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      }
+    ]
+  },
+  "65ab82b9-ad9a-4f8a-bf07-f443aedd918c": {
+    "document_id": "65ab82b9-ad9a-4f8a-bf07-f443aedd918c",
+    "content_hash": "48d121029e5eaf97249358bea59ef4b62966a344860f7f830cea2a0ce41f74b2",
+    "current_path": "data/workflows/handout.md",
+    "category": "workflows",
+    "title": "Workflow reliability",
+    "level": "L1",
+    "key": "65ab82b9-ad9a-4f8a-bf07-f443aedd918c",
+    "description": "Retries need a stable operation key.",
+    "summary": "Workflow reliability Retries need a stable operation key. A duplicate event must not publish two reports.",
+    "text": "Workflow reliability\nRetries need a stable operation key.\nWorkflow reliability Retries need a stable operation key. A duplicate event must not publish two reports.\nWorkflow reliability",
+    "sections": [
+      {
+        "fragment_id": "65ab82b9-ad9a-4f8a-bf07-f443aedd918c:0001",
+        "heading": "Workflow reliability",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      }
+    ]
+  },
+  "d06e2f8e-abf7-498a-981d-a425a9bc151a": {
+    "document_id": "d06e2f8e-abf7-498a-981d-a425a9bc151a",
+    "content_hash": "525517ebd7365b856639d5b6cd1e7894fcea84d4b1d65fcb63cb3fe78a57144d",
+    "current_path": "data/workflows/meeting.txt",
+    "category": "workflows",
+    "title": "Workflow workers poll a task queue.",
+    "level": "L1",
+    "key": "d06e2f8e-abf7-498a-981d-a425a9bc151a",
+    "description": "Workflow workers poll a task queue.",
+    "summary": "Workflow workers poll a task queue. A heartbeat records progress during long activities.",
+    "text": "Workflow workers poll a task queue.\nWorkflow workers poll a task queue.\nWorkflow workers poll a task queue. A heartbeat records progress during long activities.\nWorkflow workers poll a task queue.",
+    "sections": [
+      {
+        "fragment_id": "d06e2f8e-abf7-498a-981d-a425a9bc151a:0001",
+        "heading": "Workflow workers poll a task queue.",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      }
+    ]
+  },
+  "4ccfed4f-7e13-4e52-ad06-6c3689947757": {
+    "document_id": "4ccfed4f-7e13-4e52-ad06-6c3689947757",
+    "content_hash": "f571eb174343366b62336cc301d219c13117180000eac1bd57ff2e459b1511eb",
+    "current_path": "data/workflows/mixed.md",
+    "category": "workflows",
+    "title": "Search or workflows?",
+    "level": "L1",
+    "key": "4ccfed4f-7e13-4e52-ad06-6c3689947757",
+    "description": "A scheduled workflow rebuilds the search index.",
+    "summary": "Search or workflows? A scheduled workflow rebuilds the search index. The operations team owns scheduling and recovery.",
+    "text": "Search or workflows?\nA scheduled workflow rebuilds the search index.\nSearch or workflows? A scheduled workflow rebuilds the search index. The operations team owns scheduling and recovery.\nSearch or workflows?",
+    "sections": [
+      {
+        "fragment_id": "4ccfed4f-7e13-4e52-ad06-6c3689947757:0001",
+        "heading": "Search or workflows?",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      }
+    ]
+  },
+  "705d2875-9cf9-4821-9735-68669f1f179b": {
+    "document_id": "705d2875-9cf9-4821-9735-68669f1f179b",
+    "content_hash": "009e8ac3433034aa20e7ee66f996921de86f4fa41dbe67530497dff2f506638d",
+    "current_path": "data/search/card.md",
+    "category": "search",
+    "title": "Search",
+    "level": "L1",
+    "key": "705d2875-9cf9-4821-9735-68669f1f179b",
+    "description": "Phrase search respects token order.",
+    "summary": "Search Phrase search respects token order. Test the phrase against a known document.",
+    "text": "Search\nPhrase search respects token order.\nSearch Phrase search respects token order. Test the phrase against a known document.\nSearch",
+    "sections": [
+      {
+        "fragment_id": "705d2875-9cf9-4821-9735-68669f1f179b:0001",
+        "heading": "Search",
+        "start_line": 1,
+        "end_line": 3,
+        "position": 1
+      }
+    ]
+  },
+  "93b2a196-f3dd-4832-b419-5af0793163ff": {
+    "document_id": "93b2a196-f3dd-4832-b419-5af0793163ff",
+    "content_hash": "34120843b6c844f44ef9ee156873738f61cb6ea5a52bde128a2809f372727ce8",
+    "current_path": "data/workflows/reminder.txt",
+    "category": "workflows",
+    "title": "Workflow timeouts stop retries from continuing indefinitely.",
+    "level": "L1",
+    "key": "93b2a196-f3dd-4832-b419-5af0793163ff",
+    "description": "Workflow timeouts stop retries from continuing indefinitely.",
+    "summary": "Workflow timeouts stop retries from continuing indefinitely. Record the failed attempt.",
+    "text": "Workflow timeouts stop retries from continuing indefinitely.\nWorkflow timeouts stop retries from continuing indefinitely.\nWorkflow timeouts stop retries from continuing indefinitely. Record the failed attempt.\nWorkflow timeouts stop retries from continuing indefinitely.",
+    "sections": [
+      {
+        "fragment_id": "93b2a196-f3dd-4832-b419-5af0793163ff:0001",
+        "heading": "Workflow timeouts stop retries from continuing indefinitely.",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      }
+    ]
+  },
+  "1ee4883c-6bb0-4a29-900f-d0f330991c54": {
+    "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+    "content_hash": "6aa5aef4db82b5485519ca3cf0ecd6d62104ad776e49a99c69a814c31cfe45f8",
+    "current_path": "data/storage/card-01.md",
+    "category": "storage",
+    "title": "Snapshot retention (ST-01)",
+    "level": "L1",
+    "key": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+    "description": "Save a durable copy of the conversation after each successful stage.",
+    "summary": "ST-01 snapshot retention: save durable conversation copies after each stage; expired snapshots cannot restore older edits.",
+    "text": "Snapshot retention (ST-01)\nSave a durable copy of the conversation after each successful stage.\nST-01 snapshot retention: save durable conversation copies after each stage; expired snapshots cannot restore older edits.\nSnapshot retention (ST-01)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+        "heading": "Snapshot retention (ST-01)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "346da3f9-9cd9-491d-8c34-5c6b82599e94": {
+    "document_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94",
+    "content_hash": "21d450aafbc7400d249f2acf8ca34a25568f4fe8ed3b780db30c4f0127cd6203",
+    "current_path": "data/retrieval/card-02.md",
+    "category": "retrieval",
+    "title": "Exact phrase lookup (IR-01)",
+    "level": "L1",
+    "key": "346da3f9-9cd9-491d-8c34-5c6b82599e94",
+    "description": "Preserve the order and positions of query terms.",
+    "summary": "IR-01 exact phrase lookup: preserve query term order and positions; reordered words can change meaning.",
+    "text": "Exact phrase lookup (IR-01)\nPreserve the order and positions of query terms.\nIR-01 exact phrase lookup: preserve query term order and positions; reordered words can change meaning.\nExact phrase lookup (IR-01)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94:0001",
+        "heading": "Exact phrase lookup (IR-01)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "cf55f794-361a-48a2-9f1f-a8903326512f": {
+    "document_id": "cf55f794-361a-48a2-9f1f-a8903326512f",
+    "content_hash": "37a84eeb35830578115701b430af532d2ab3e08560ebeaf96078f732c97d82e8",
+    "current_path": "data/evaluation/card-03.md",
+    "category": "evaluation",
+    "title": "Recall measurement (EV-01)",
+    "level": "L1",
+    "key": "cf55f794-361a-48a2-9f1f-a8903326512f",
+    "description": "Count relevant results against a complete relevance set.",
+    "summary": "EV-01 recall measurement: count relevant results against a complete relevance set; unjudged results skew the denominator.",
+    "text": "Recall measurement (EV-01)\nCount relevant results against a complete relevance set.\nEV-01 recall measurement: count relevant results against a complete relevance set; unjudged results skew the denominator.\nRecall measurement (EV-01)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "cf55f794-361a-48a2-9f1f-a8903326512f:0001",
+        "heading": "Recall measurement (EV-01)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "cf55f794-361a-48a2-9f1f-a8903326512f:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "cf55f794-361a-48a2-9f1f-a8903326512f:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "cf55f794-361a-48a2-9f1f-a8903326512f:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "cf55f794-361a-48a2-9f1f-a8903326512f:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "cf55f794-361a-48a2-9f1f-a8903326512f:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "01fee671-4bec-4a67-81b7-69ab858e56e0": {
+    "document_id": "01fee671-4bec-4a67-81b7-69ab858e56e0",
+    "content_hash": "480bdda0005b60c0aa3b63b07ce1a9c27ad78c3f9a8fef9effc70912664ffeb8",
+    "current_path": "data/orchestration/card-04.md",
+    "category": "orchestration",
+    "title": "Retry policy (WF-01)",
+    "level": "L1",
+    "key": "01fee671-4bec-4a67-81b7-69ab858e56e0",
+    "description": "Retry transient operations after a bounded delay.",
+    "summary": "WF-01 retry policy: retry transient operations after a bounded delay; repeated writes can duplicate external effects.",
+    "text": "Retry policy (WF-01)\nRetry transient operations after a bounded delay.\nWF-01 retry policy: retry transient operations after a bounded delay; repeated writes can duplicate external effects.\nRetry policy (WF-01)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "01fee671-4bec-4a67-81b7-69ab858e56e0:0001",
+        "heading": "Retry policy (WF-01)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "01fee671-4bec-4a67-81b7-69ab858e56e0:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "01fee671-4bec-4a67-81b7-69ab858e56e0:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "01fee671-4bec-4a67-81b7-69ab858e56e0:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "01fee671-4bec-4a67-81b7-69ab858e56e0:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "01fee671-4bec-4a67-81b7-69ab858e56e0:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1": {
+    "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+    "content_hash": "34c76c365a949503d5d69ef0d92b6b786b89f8a8e72b9c794443fe9acdeeee52",
+    "current_path": "data/storage/card-05.md",
+    "category": "storage",
+    "title": "Write-ahead logging (ST-02)",
+    "level": "L1",
+    "key": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+    "description": "Record the intended change before rewriting the main file.",
+    "summary": "Write-ahead logging records intended changes before rewriting the main file.",
+    "text": "Write-ahead logging (ST-02)\nRecord the intended change before rewriting the main file.\nWrite-ahead logging records intended changes before rewriting the main file.\nWrite-ahead logging (ST-02)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0001",
+        "heading": "Write-ahead logging (ST-02)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "8ff2cf99-815c-4330-920b-13972872e4c0": {
+    "document_id": "8ff2cf99-815c-4330-920b-13972872e4c0",
+    "content_hash": "30df6f279f001b4d082d2c86b3acb4fabf54eb91dacbc0317828f6347f6ca817",
+    "current_path": "data/retrieval/card-06.md",
+    "category": "retrieval",
+    "title": "Dense retrieval (IR-02)",
+    "level": "L1",
+    "key": "8ff2cf99-815c-4330-920b-13972872e4c0",
+    "description": "Map paraphrases to nearby points in an embedding space.",
+    "summary": "Dense retrieval maps paraphrases to nearby points in an embedding space.",
+    "text": "Dense retrieval (IR-02)\nMap paraphrases to nearby points in an embedding space.\nDense retrieval maps paraphrases to nearby points in an embedding space.\nDense retrieval (IR-02)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "8ff2cf99-815c-4330-920b-13972872e4c0:0001",
+        "heading": "Dense retrieval (IR-02)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "8ff2cf99-815c-4330-920b-13972872e4c0:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "8ff2cf99-815c-4330-920b-13972872e4c0:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "8ff2cf99-815c-4330-920b-13972872e4c0:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "8ff2cf99-815c-4330-920b-13972872e4c0:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "8ff2cf99-815c-4330-920b-13972872e4c0:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "16ec6819-0851-4efe-8ced-175446538849": {
+    "document_id": "16ec6819-0851-4efe-8ced-175446538849",
+    "content_hash": "72eae758c95996e5e3bb7812b54c76606dbb11f400f06683b35a5c24a483f7f7",
+    "current_path": "data/evaluation/card-07.md",
+    "category": "evaluation",
+    "title": "Precision sampling (EV-02)",
+    "level": "L1",
+    "key": "16ec6819-0851-4efe-8ced-175446538849",
+    "description": "Judge a random sample of returned passages.",
+    "summary": "Precision sampling judges a random sample of returned passages.",
+    "text": "Precision sampling (EV-02)\nJudge a random sample of returned passages.\nPrecision sampling judges a random sample of returned passages.\nPrecision sampling (EV-02)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "16ec6819-0851-4efe-8ced-175446538849:0001",
+        "heading": "Precision sampling (EV-02)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "16ec6819-0851-4efe-8ced-175446538849:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "16ec6819-0851-4efe-8ced-175446538849:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "16ec6819-0851-4efe-8ced-175446538849:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "16ec6819-0851-4efe-8ced-175446538849:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "16ec6819-0851-4efe-8ced-175446538849:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "b945a270-7f41-48a7-b4b7-36c12b1969fa": {
+    "document_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa",
+    "content_hash": "a53961a85bfea2d938884a1dbd79626d9081058962132cd8935c4776db5a1349",
+    "current_path": "data/orchestration/card-08.md",
+    "category": "orchestration",
+    "title": "Worker recovery (WF-02)",
+    "level": "L1",
+    "key": "b945a270-7f41-48a7-b4b7-36c12b1969fa",
+    "description": "Reopen unfinished work after the executor restarts.",
+    "summary": "Worker recovery reopens unfinished work after the executor restarts.",
+    "text": "Worker recovery (WF-02)\nReopen unfinished work after the executor restarts.\nWorker recovery reopens unfinished work after the executor restarts.\nWorker recovery (WF-02)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa:0001",
+        "heading": "Worker recovery (WF-02)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "b14ee034-d07f-479d-9274-aa17db24dcc7": {
+    "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+    "content_hash": "add4cabea604f6c86b1cf175ca41ef36b1ecee353b28f25a0868113427489157",
+    "current_path": "data/storage/card-09.md",
+    "category": "storage",
+    "title": "Replica lag (ST-03)",
+    "level": "L1",
+    "key": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+    "description": "Read a recent commit from the writer before trusting a replica.",
+    "summary": "Replica lag: read recent commit before trusting replica state.",
+    "text": "Replica lag (ST-03)\nRead a recent commit from the writer before trusting a replica.\nReplica lag: read recent commit before trusting replica state.\nReplica lag (ST-03)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0001",
+        "heading": "Replica lag (ST-03)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "de297149-9945-4c91-9fda-00341867faa4": {
+    "document_id": "de297149-9945-4c91-9fda-00341867faa4",
+    "content_hash": "432fa3b83842f51da6780eb9699cca34c7b3731ed1cb7d29925b5e1d84effe09",
+    "current_path": "data/retrieval/card-10.md",
+    "category": "retrieval",
+    "title": "BM25 ranking (IR-03)",
+    "level": "L1",
+    "key": "de297149-9945-4c91-9fda-00341867faa4",
+    "description": "Weight term frequency against document length.",
+    "summary": "BM25 ranking: weight term frequency against document length.",
+    "text": "BM25 ranking (IR-03)\nWeight term frequency against document length.\nBM25 ranking: weight term frequency against document length.\nBM25 ranking (IR-03)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "de297149-9945-4c91-9fda-00341867faa4:0001",
+        "heading": "BM25 ranking (IR-03)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "de297149-9945-4c91-9fda-00341867faa4:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "de297149-9945-4c91-9fda-00341867faa4:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "de297149-9945-4c91-9fda-00341867faa4:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "de297149-9945-4c91-9fda-00341867faa4:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "de297149-9945-4c91-9fda-00341867faa4:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "5622d177-f20b-49e1-aaed-86844033db52": {
+    "document_id": "5622d177-f20b-49e1-aaed-86844033db52",
+    "content_hash": "4b9d616e277c7ae89e7b3f92aec9208131574193c3e66beb29df46e5e2817d9b",
+    "current_path": "data/evaluation/card-11.md",
+    "category": "evaluation",
+    "title": "Blind review (EV-03)",
+    "level": "L1",
+    "key": "5622d177-f20b-49e1-aaed-86844033db52",
+    "description": "Hide system labels before asking raters to compare outputs.",
+    "summary": "Blind review: hide system labels before raters compare outputs.",
+    "text": "Blind review (EV-03)\nHide system labels before asking raters to compare outputs.\nBlind review: hide system labels before raters compare outputs.\nBlind review (EV-03)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "5622d177-f20b-49e1-aaed-86844033db52:0001",
+        "heading": "Blind review (EV-03)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "5622d177-f20b-49e1-aaed-86844033db52:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "5622d177-f20b-49e1-aaed-86844033db52:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "5622d177-f20b-49e1-aaed-86844033db52:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "5622d177-f20b-49e1-aaed-86844033db52:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "5622d177-f20b-49e1-aaed-86844033db52:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "c513296b-cb24-4332-94d1-e667279c0f47": {
+    "document_id": "c513296b-cb24-4332-94d1-e667279c0f47",
+    "content_hash": "93d28ee12ca79b1a194e74efa5f5b236583d0eb58cf215da6c103ec08c68d23f",
+    "current_path": "data/orchestration/card-12.md",
+    "category": "orchestration",
+    "title": "Task cancellation (WF-03)",
+    "level": "L1",
+    "key": "c513296b-cb24-4332-94d1-e667279c0f47",
+    "description": "Check for a stop signal before the next action.",
+    "summary": "Task cancellation: check stop signal before next action.",
+    "text": "Task cancellation (WF-03)\nCheck for a stop signal before the next action.\nTask cancellation: check stop signal before next action.\nTask cancellation (WF-03)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "c513296b-cb24-4332-94d1-e667279c0f47:0001",
+        "heading": "Task cancellation (WF-03)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "c513296b-cb24-4332-94d1-e667279c0f47:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "c513296b-cb24-4332-94d1-e667279c0f47:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "c513296b-cb24-4332-94d1-e667279c0f47:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "c513296b-cb24-4332-94d1-e667279c0f47:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "c513296b-cb24-4332-94d1-e667279c0f47:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "ac232a6b-7873-4972-acc0-58ee4e571348": {
+    "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+    "content_hash": "a7ebdd850239b4bd7c4f0f75afdf1ddcaba73e3163fc8818a7811addbe3d7525",
+    "current_path": "data/storage/card-13.md",
+    "category": "storage",
+    "title": "Object archives (ST-04)",
+    "level": "L1",
+    "key": "ac232a6b-7873-4972-acc0-58ee4e571348",
+    "description": "Keep immutable payloads in a bucket and link them by digest.",
+    "summary": "Object archives: keep immutable payloads in a bucket, link by digest.",
+    "text": "Object archives (ST-04)\nKeep immutable payloads in a bucket and link them by digest.\nObject archives: keep immutable payloads in a bucket, link by digest.\nObject archives (ST-04)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0001",
+        "heading": "Object archives (ST-04)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "93ac0927-e39b-4400-ba38-8de5237fa299": {
+    "document_id": "93ac0927-e39b-4400-ba38-8de5237fa299",
+    "content_hash": "d8b750b3029ce513f956713a84e4298bc0968d19a316d4fa1f1a3b10c612bcaf",
+    "current_path": "data/retrieval/card-14.md",
+    "category": "retrieval",
+    "title": "Reciprocal rank fusion (IR-04)",
+    "level": "L1",
+    "key": "93ac0927-e39b-4400-ba38-8de5237fa299",
+    "description": "Combine ranked lists using reciprocal positions.",
+    "summary": "Reciprocal rank fusion: combine ranked lists using reciprocal positions.",
+    "text": "Reciprocal rank fusion (IR-04)\nCombine ranked lists using reciprocal positions.\nReciprocal rank fusion: combine ranked lists using reciprocal positions.\nReciprocal rank fusion (IR-04)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "93ac0927-e39b-4400-ba38-8de5237fa299:0001",
+        "heading": "Reciprocal rank fusion (IR-04)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "93ac0927-e39b-4400-ba38-8de5237fa299:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "93ac0927-e39b-4400-ba38-8de5237fa299:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "93ac0927-e39b-4400-ba38-8de5237fa299:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "93ac0927-e39b-4400-ba38-8de5237fa299:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "93ac0927-e39b-4400-ba38-8de5237fa299:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "211f7745-65e0-47cc-bed4-87c1359fecd9": {
+    "document_id": "211f7745-65e0-47cc-bed4-87c1359fecd9",
+    "content_hash": "1c5e7cdc66da13e7947becae2b9ff2a11932b5d3acc59b0af75abdd7c4a5ac5f",
+    "current_path": "data/evaluation/card-15.md",
+    "category": "evaluation",
+    "title": "Annotation agreement (EV-04)",
+    "level": "L1",
+    "key": "211f7745-65e0-47cc-bed4-87c1359fecd9",
+    "description": "Resolve disagreements against a shared rubric.",
+    "summary": "Annotation agreement: resolve disagreements against a shared rubric.",
+    "text": "Annotation agreement (EV-04)\nResolve disagreements against a shared rubric.\nAnnotation agreement: resolve disagreements against a shared rubric.\nAnnotation agreement (EV-04)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "211f7745-65e0-47cc-bed4-87c1359fecd9:0001",
+        "heading": "Annotation agreement (EV-04)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "211f7745-65e0-47cc-bed4-87c1359fecd9:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "211f7745-65e0-47cc-bed4-87c1359fecd9:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "211f7745-65e0-47cc-bed4-87c1359fecd9:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "211f7745-65e0-47cc-bed4-87c1359fecd9:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "211f7745-65e0-47cc-bed4-87c1359fecd9:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "faa3fe05-4663-482b-a225-3080d6de0b7d": {
+    "document_id": "faa3fe05-4663-482b-a225-3080d6de0b7d",
+    "content_hash": "f18a1bd50d36b5de892b3da73ff6b94a5c9e499636b6f05b9e70ac41abcd5892",
+    "current_path": "data/orchestration/card-16.md",
+    "category": "orchestration",
+    "title": "Schedule overlap (WF-04)",
+    "level": "L1",
+    "key": "faa3fe05-4663-482b-a225-3080d6de0b7d",
+    "description": "Skip a period when the previous job is still active.",
+    "summary": "Schedule overlap: skip a period when previous job still active.",
+    "text": "Schedule overlap (WF-04)\nSkip a period when the previous job is still active.\nSchedule overlap: skip a period when previous job still active.\nSchedule overlap (WF-04)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "faa3fe05-4663-482b-a225-3080d6de0b7d:0001",
+        "heading": "Schedule overlap (WF-04)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "faa3fe05-4663-482b-a225-3080d6de0b7d:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "faa3fe05-4663-482b-a225-3080d6de0b7d:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "faa3fe05-4663-482b-a225-3080d6de0b7d:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "faa3fe05-4663-482b-a225-3080d6de0b7d:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "faa3fe05-4663-482b-a225-3080d6de0b7d:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "d0d7cd62-d729-46d9-babf-0741147ff536": {
+    "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+    "content_hash": "133bf532e36657fb3b8595d1514e206a784977089b717db989a37583de758c2e",
+    "current_path": "data/storage/card-17.md",
+    "category": "storage",
+    "title": "Relational checkpoints (ST-05)",
+    "level": "L1",
+    "key": "d0d7cd62-d729-46d9-babf-0741147ff536",
+    "description": "Commit the state and its progress cursor in one database transaction.",
+    "summary": "Relational checkpoints: commit state and progress cursor in one transaction.",
+    "text": "Relational checkpoints (ST-05)\nCommit the state and its progress cursor in one database transaction.\nRelational checkpoints: commit state and progress cursor in one transaction.\nRelational checkpoints (ST-05)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0001",
+        "heading": "Relational checkpoints (ST-05)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "1c7a8780-588f-4b9e-a339-1495b31b8e19": {
+    "document_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19",
+    "content_hash": "3beccbb25deaf429f4af2ec0c64c04cd6b11f396de58aae034bdf7be30a137e4",
+    "current_path": "data/retrieval/card-18.md",
+    "category": "retrieval",
+    "title": "Passage boundaries (IR-05)",
+    "level": "L1",
+    "key": "1c7a8780-588f-4b9e-a339-1495b31b8e19",
+    "description": "Split at section headings and keep source offsets.",
+    "summary": "Passage boundaries: split at headings, keep source offsets.",
+    "text": "Passage boundaries (IR-05)\nSplit at section headings and keep source offsets.\nPassage boundaries: split at headings, keep source offsets.\nPassage boundaries (IR-05)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19:0001",
+        "heading": "Passage boundaries (IR-05)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "59fcbc44-5db0-490c-98df-00f9c4f99956": {
+    "document_id": "59fcbc44-5db0-490c-98df-00f9c4f99956",
+    "content_hash": "6c94d5dc592047aa000ea05c77d363aeab52b8e9a6c71d8b3a2be12524d47396",
+    "current_path": "data/evaluation/card-19.md",
+    "category": "evaluation",
+    "title": "Evaluation leakage (EV-05)",
+    "level": "L1",
+    "key": "59fcbc44-5db0-490c-98df-00f9c4f99956",
+    "description": "Keep related questions together when splitting the dataset.",
+    "summary": "Evaluation leakage: keep related questions together when splitting.",
+    "text": "Evaluation leakage (EV-05)\nKeep related questions together when splitting the dataset.\nEvaluation leakage: keep related questions together when splitting.\nEvaluation leakage (EV-05)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "59fcbc44-5db0-490c-98df-00f9c4f99956:0001",
+        "heading": "Evaluation leakage (EV-05)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "59fcbc44-5db0-490c-98df-00f9c4f99956:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "59fcbc44-5db0-490c-98df-00f9c4f99956:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "59fcbc44-5db0-490c-98df-00f9c4f99956:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "59fcbc44-5db0-490c-98df-00f9c4f99956:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "59fcbc44-5db0-490c-98df-00f9c4f99956:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "a59185cb-6e17-4e5b-af23-afba32289865": {
+    "document_id": "a59185cb-6e17-4e5b-af23-afba32289865",
+    "content_hash": "8e671e6550cb41e90265cd70a2562a101ffe6ac130c4427256e154514855e1c5",
+    "current_path": "data/orchestration/card-20.md",
+    "category": "orchestration",
+    "title": "Progress heartbeat (WF-05)",
+    "level": "L1",
+    "key": "a59185cb-6e17-4e5b-af23-afba32289865",
+    "description": "Publish the last completed range during slow work.",
+    "summary": "Progress heartbeat: publish last completed range during slow work.",
+    "text": "Progress heartbeat (WF-05)\nPublish the last completed range during slow work.\nProgress heartbeat: publish last completed range during slow work.\nProgress heartbeat (WF-05)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "a59185cb-6e17-4e5b-af23-afba32289865:0001",
+        "heading": "Progress heartbeat (WF-05)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "a59185cb-6e17-4e5b-af23-afba32289865:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "a59185cb-6e17-4e5b-af23-afba32289865:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "a59185cb-6e17-4e5b-af23-afba32289865:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "a59185cb-6e17-4e5b-af23-afba32289865:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "a59185cb-6e17-4e5b-af23-afba32289865:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2": {
+    "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+    "content_hash": "3b422f98382d99e4417596d1b5642a869630e02de2b13fa3ed3cc938c649eb65",
+    "current_path": "data/storage/card-21.md",
+    "category": "storage",
+    "title": "Incremental backups (ST-06)",
+    "level": "L1",
+    "key": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+    "description": "Persist changed blocks between periodic full copies.",
+    "summary": "Incremental backups persisting changed blocks between full copies",
+    "text": "Incremental backups (ST-06)\nPersist changed blocks between periodic full copies.\nIncremental backups persisting changed blocks between full copies\nIncremental backups (ST-06)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0001",
+        "heading": "Incremental backups (ST-06)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf": {
+    "document_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf",
+    "content_hash": "851f5cf84a5d6ca02acd76c9d5c71b4867611f64f3f308dd9814c4ff27ad3ece",
+    "current_path": "data/retrieval/card-22.md",
+    "category": "retrieval",
+    "title": "Reranking (IR-06)",
+    "level": "L1",
+    "key": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf",
+    "description": "Score a small candidate list with a cross encoder.",
+    "summary": "Reranking candidate lists with a cross encoder",
+    "text": "Reranking (IR-06)\nScore a small candidate list with a cross encoder.\nReranking candidate lists with a cross encoder\nReranking (IR-06)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf:0001",
+        "heading": "Reranking (IR-06)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "72085b98-8c99-47d8-90be-b5a4ecf5b3b1": {
+    "document_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1",
+    "content_hash": "77a0da95b1065f4bd8975c1c0bbd1472895aa53fe13d49724162d4fc63c9f48b",
+    "current_path": "data/evaluation/card-23.md",
+    "category": "evaluation",
+    "title": "Citation audit (EV-06)",
+    "level": "L1",
+    "key": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1",
+    "description": "Check each claim against its referenced source lines.",
+    "summary": "Citation audit checking claims against source lines",
+    "text": "Citation audit (EV-06)\nCheck each claim against its referenced source lines.\nCitation audit checking claims against source lines\nCitation audit (EV-06)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1:0001",
+        "heading": "Citation audit (EV-06)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "3a998239-2259-4b52-87c0-b250fbbb49ca": {
+    "document_id": "3a998239-2259-4b52-87c0-b250fbbb49ca",
+    "content_hash": "ca0795e40e382f1e8a1d1a49f3cc577d7e1f32d57abae28c03dfe94ac12de2ce",
+    "current_path": "data/orchestration/card-24.md",
+    "category": "orchestration",
+    "title": "Work queues (WF-06)",
+    "level": "L1",
+    "key": "3a998239-2259-4b52-87c0-b250fbbb49ca",
+    "description": "Separate task submission from worker execution.",
+    "summary": "Work queues separating task submission from execution",
+    "text": "Work queues (WF-06)\nSeparate task submission from worker execution.\nWork queues separating task submission from execution\nWork queues (WF-06)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "3a998239-2259-4b52-87c0-b250fbbb49ca:0001",
+        "heading": "Work queues (WF-06)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "3a998239-2259-4b52-87c0-b250fbbb49ca:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "3a998239-2259-4b52-87c0-b250fbbb49ca:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "3a998239-2259-4b52-87c0-b250fbbb49ca:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "3a998239-2259-4b52-87c0-b250fbbb49ca:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "3a998239-2259-4b52-87c0-b250fbbb49ca:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "1129442b-c617-48a8-ad1c-595e04e12fff": {
+    "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+    "content_hash": "66e825814b30ff0de94122aa17940ec8bdc4c022bd9fec554a98786b172d4a20",
+    "current_path": "data/storage/card-25.md",
+    "category": "storage",
+    "title": "Lease renewal (ST-07)",
+    "level": "L1",
+    "key": "1129442b-c617-48a8-ad1c-595e04e12fff",
+    "description": "Refresh the lease while a worker owns a record.",
+    "summary": "Lease renewal while a worker owns a record; expired lease risks double update.",
+    "text": "Lease renewal (ST-07)\nRefresh the lease while a worker owns a record.\nLease renewal while a worker owns a record; expired lease risks double update.\nLease renewal (ST-07)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0001",
+        "heading": "Lease renewal (ST-07)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5": {
+    "document_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5",
+    "content_hash": "317231b45defad651e69fffdee168e5fc3a0e573d09d7088692f32315f8636bf",
+    "current_path": "data/retrieval/card-26.md",
+    "category": "retrieval",
+    "title": "Literal scans (IR-07)",
+    "level": "L1",
+    "key": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5",
+    "description": "Enumerate every case-sensitive match and keep the line number.",
+    "summary": "Literal case-sensitive scans keep line numbers; punctuation can hide equivalent terms.",
+    "text": "Literal scans (IR-07)\nEnumerate every case-sensitive match and keep the line number.\nLiteral case-sensitive scans keep line numbers; punctuation can hide equivalent terms.\nLiteral scans (IR-07)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5:0001",
+        "heading": "Literal scans (IR-07)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "689df082-0d4b-4061-af65-d108bf4717c5": {
+    "document_id": "689df082-0d4b-4061-af65-d108bf4717c5",
+    "content_hash": "22eb07e8712006547941c112a1aaf4268abe22af6c432ff6c3ba886de543c9d2",
+    "current_path": "data/evaluation/card-27.md",
+    "category": "evaluation",
+    "title": "Latency percentiles (EV-07)",
+    "level": "L1",
+    "key": "689df082-0d4b-4061-af65-d108bf4717c5",
+    "description": "Report the distribution of end-to-end response times.",
+    "summary": "Latency percentiles report response-time distribution; averages hide slow requests.",
+    "text": "Latency percentiles (EV-07)\nReport the distribution of end-to-end response times.\nLatency percentiles report response-time distribution; averages hide slow requests.\nLatency percentiles (EV-07)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "689df082-0d4b-4061-af65-d108bf4717c5:0001",
+        "heading": "Latency percentiles (EV-07)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "689df082-0d4b-4061-af65-d108bf4717c5:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "689df082-0d4b-4061-af65-d108bf4717c5:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "689df082-0d4b-4061-af65-d108bf4717c5:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "689df082-0d4b-4061-af65-d108bf4717c5:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "689df082-0d4b-4061-af65-d108bf4717c5:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f": {
+    "document_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f",
+    "content_hash": "eb939a0d8c2d40f7768030bc0e6c1c99d8e0b5f54645979d19af6f965be65b4e",
+    "current_path": "data/orchestration/card-28.md",
+    "category": "orchestration",
+    "title": "Child budgets (WF-07)",
+    "level": "L1",
+    "key": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f",
+    "description": "Deduct delegated work from the parent allowance.",
+    "summary": "Child budgets deduct delegated work from parent allowance; counters can overspend.",
+    "text": "Child budgets (WF-07)\nDeduct delegated work from the parent allowance.\nChild budgets deduct delegated work from parent allowance; counters can overspend.\nChild budgets (WF-07)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f:0001",
+        "heading": "Child budgets (WF-07)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "f6a18719-7664-42e4-b84a-7f2f4993392e": {
+    "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+    "content_hash": "40e59af264ca6d992ce00e8378ff7ebfd5a73b990ba90db1d2d50b18ab8b4e1f",
+    "current_path": "data/storage/card-29.md",
+    "category": "storage",
+    "title": "Restore drills (ST-08)",
+    "level": "L1",
+    "key": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+    "description": "Rebuild the saved conversation in a fresh process and compare its digest.",
+    "summary": "Restore drills: rebuild saved conversation and compare digest.",
+    "text": "Restore drills (ST-08)\nRebuild the saved conversation in a fresh process and compare its digest.\nRestore drills: rebuild saved conversation and compare digest.\nRestore drills (ST-08)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0001",
+        "heading": "Restore drills (ST-08)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "bcf3b566-ea50-42c9-9638-6931de041e7c": {
+    "document_id": "bcf3b566-ea50-42c9-9638-6931de041e7c",
+    "content_hash": "73e9e7ee4ecf2d0bb9c68304cffaaeaecbb67a57d7d8ac7b198124e58a75b9bc",
+    "current_path": "data/retrieval/card-30.md",
+    "category": "retrieval",
+    "title": "Query expansion (IR-08)",
+    "level": "L1",
+    "key": "bcf3b566-ea50-42c9-9638-6931de041e7c",
+    "description": "Add synonyms from a controlled vocabulary.",
+    "summary": "Query expansion using synonyms from a controlled vocabulary.",
+    "text": "Query expansion (IR-08)\nAdd synonyms from a controlled vocabulary.\nQuery expansion using synonyms from a controlled vocabulary.\nQuery expansion (IR-08)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "bcf3b566-ea50-42c9-9638-6931de041e7c:0001",
+        "heading": "Query expansion (IR-08)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "bcf3b566-ea50-42c9-9638-6931de041e7c:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "bcf3b566-ea50-42c9-9638-6931de041e7c:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "bcf3b566-ea50-42c9-9638-6931de041e7c:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "bcf3b566-ea50-42c9-9638-6931de041e7c:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "bcf3b566-ea50-42c9-9638-6931de041e7c:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "b9d0b5cd-3c72-44b2-b9ed-19798ac93436": {
+    "document_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436",
+    "content_hash": "4c67d51e9365f1add177e290f83a3cf2450a78503d214eb14dc1ea51b3b52e55",
+    "current_path": "data/evaluation/card-31.md",
+    "category": "evaluation",
+    "title": "Calibration (EV-08)",
+    "level": "L1",
+    "key": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436",
+    "description": "Group predictions by stated confidence and compare observed accuracy.",
+    "summary": "Calibration: group predictions by confidence, compare accuracy.",
+    "text": "Calibration (EV-08)\nGroup predictions by stated confidence and compare observed accuracy.\nCalibration: group predictions by confidence, compare accuracy.\nCalibration (EV-08)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436:0001",
+        "heading": "Calibration (EV-08)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "b30b52c2-9862-4469-9219-0cc38cf3040f": {
+    "document_id": "b30b52c2-9862-4469-9219-0cc38cf3040f",
+    "content_hash": "e720ce96704f52e18d846f0201b8636176e5f96c86cccf352dcef5cfc57099e8",
+    "current_path": "data/orchestration/card-32.md",
+    "category": "orchestration",
+    "title": "Idempotent publication (WF-08)",
+    "level": "L1",
+    "key": "b30b52c2-9862-4469-9219-0cc38cf3040f",
+    "description": "Use a stable run identifier as the output key.",
+    "summary": "Idempotent publication using a stable run identifier key.",
+    "text": "Idempotent publication (WF-08)\nUse a stable run identifier as the output key.\nIdempotent publication using a stable run identifier key.\nIdempotent publication (WF-08)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "b30b52c2-9862-4469-9219-0cc38cf3040f:0001",
+        "heading": "Idempotent publication (WF-08)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "b30b52c2-9862-4469-9219-0cc38cf3040f:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "b30b52c2-9862-4469-9219-0cc38cf3040f:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "b30b52c2-9862-4469-9219-0cc38cf3040f:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "b30b52c2-9862-4469-9219-0cc38cf3040f:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "b30b52c2-9862-4469-9219-0cc38cf3040f:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "304fb134-6f76-418e-9901-3ace61731e96": {
+    "document_id": "304fb134-6f76-418e-9901-3ace61731e96",
+    "content_hash": "58e4df7f5776e84c18daf7b59af1d67c305344212742e08d53793bd2f6cad9f9",
+    "current_path": "data/retrieval/extra-1.md",
+    "category": "retrieval",
+    "title": "Bilingual retrieval (NEW-01)",
+    "level": "L1",
+    "key": "304fb134-6f76-418e-9901-3ace61731e96",
+    "description": "Align translations in a shared semantic space.",
+    "summary": "Bilingual retrieval aligning translations in shared semantic space.",
+    "text": "Bilingual retrieval (NEW-01)\nAlign translations in a shared semantic space.\nBilingual retrieval aligning translations in shared semantic space.\nBilingual retrieval (NEW-01)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "304fb134-6f76-418e-9901-3ace61731e96:0001",
+        "heading": "Bilingual retrieval (NEW-01)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "304fb134-6f76-418e-9901-3ace61731e96:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "304fb134-6f76-418e-9901-3ace61731e96:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "304fb134-6f76-418e-9901-3ace61731e96:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "304fb134-6f76-418e-9901-3ace61731e96:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "304fb134-6f76-418e-9901-3ace61731e96:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  },
+  "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff": {
+    "document_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff",
+    "content_hash": "9125594383081b8a09af19e6f9746a56f5dfcb6e0c6a8f4ce17054dbfa05806f",
+    "current_path": "data/orchestration/extra-2.md",
+    "category": "orchestration",
+    "title": "Workflow replay (NEW-02)",
+    "level": "L1",
+    "key": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff",
+    "description": "Replay recorded decisions in order.",
+    "summary": "Workflow replay of recorded decisions in order.",
+    "text": "Workflow replay (NEW-02)\nReplay recorded decisions in order.\nWorkflow replay of recorded decisions in order.\nWorkflow replay (NEW-02)\nScenario\nProcedure\nPolicy\nVerification\nLimitation",
+    "sections": [
+      {
+        "fragment_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff:0001",
+        "heading": "Workflow replay (NEW-02)",
+        "start_line": 1,
+        "end_line": 2,
+        "position": 1
+      },
+      {
+        "fragment_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff:0002",
+        "heading": "Scenario",
+        "start_line": 3,
+        "end_line": 4,
+        "position": 2
+      },
+      {
+        "fragment_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff:0003",
+        "heading": "Procedure",
+        "start_line": 5,
+        "end_line": 6,
+        "position": 3
+      },
+      {
+        "fragment_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff:0004",
+        "heading": "Policy",
+        "start_line": 7,
+        "end_line": 8,
+        "position": 4
+      },
+      {
+        "fragment_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff:0005",
+        "heading": "Verification",
+        "start_line": 9,
+        "end_line": 10,
+        "position": 5
+      },
+      {
+        "fragment_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff:0006",
+        "heading": "Limitation",
+        "start_line": 11,
+        "end_line": 12,
+        "position": 6
+      }
+    ]
+  }
+}

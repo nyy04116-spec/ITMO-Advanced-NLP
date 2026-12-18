@@ -1,0 +1,192 @@
+{
+  "kind": "web",
+  "task": "course-a6bd6ba-web",
+  "evidence": [
+    {
+      "id": "E1",
+      "uid": "U1",
+      "url": "https://raw.githubusercontent.com/hzhangse-ai-agent/langgraph-api-redis/main/README.md",
+      "title": "hzhangse-ai-agent/langgraph-api-redis",
+      "quote": "Full Redis integration for persistent state management",
+      "line": 11,
+      "offset": 532,
+      "content_hash": "f7e8409d3d88a4320693494f9f78e8793d8d827b93eb35a0d2cc2be2d98e2a20",
+      "runtime": "JavaScript",
+      "store": "Redis",
+      "route": "agent citation"
+    },
+    {
+      "id": "E2",
+      "uid": "U2",
+      "url": "https://raw.githubusercontent.com/schwabauerbriantomas-gif/langchain-agent-dos-lab/main/README.md",
+      "title": "schwabauerbriantomas-gif/langchain-agent-dos-lab",
+      "quote": "the checkpointer writes a full checkpoint (the *entire* conversation) on every superstep",
+      "line": 7,
+      "offset": 355,
+      "content_hash": "124d9b806f78b1f7dbc405619b5d69cc7fb4e020a35f886a923e7363da60e460",
+      "runtime": "Python",
+      "store": "SQLite",
+      "route": "agent citation"
+    },
+    {
+      "id": "E3",
+      "uid": "U3",
+      "url": "https://raw.githubusercontent.com/M-Hasan-Code/AI-Agent-GitHub-Backend/main/README.md",
+      "title": "M-Hasan-Code/AI-Agent-GitHub-Backend",
+      "quote": "The PostgreSQL checkpointer can save and restore agent workflow state, depending on the application's configuration.",
+      "line": 113,
+      "offset": 2871,
+      "content_hash": "4674041d53d903eb4aaede4bb3456d30c20528c1785fadcfebf43b02a390d90a",
+      "runtime": "Python",
+      "store": "PostgreSQL",
+      "route": "cache extraction"
+    },
+    {
+      "id": "E4",
+      "uid": "U4",
+      "url": "https://raw.githubusercontent.com/piyushrajtiwari/mainchatbot-backend/main/README.md",
+      "title": "piyushrajtiwari/mainchatbot-backend",
+      "quote": "The app initializes the LangGraph checkpoint tables on startup.",
+      "line": 48,
+      "offset": 2107,
+      "content_hash": "4d62fc0f7bb23a6b530ef18fa097aa179a6ad90356a10c720ab237807d64d0f1",
+      "runtime": "Python",
+      "store": "PostgreSQL",
+      "route": "cache extraction"
+    },
+    {
+      "id": "E5",
+      "uid": "U5",
+      "url": "https://raw.githubusercontent.com/hosseinabadii/LangGraph-RAG-Agent/main/README.md",
+      "title": "hosseinabadii/LangGraph-RAG-Agent",
+      "quote": "- LangGraph Postgres checkpointer (async) stores per-thread chat histories",
+      "line": 183,
+      "offset": 6276,
+      "content_hash": "2bb61232b976b3287859dc9b63aad7ae93c5172068ad84dcfc7b6357b9a4a016",
+      "runtime": "Python",
+      "store": "PostgreSQL",
+      "route": "cache extraction"
+    },
+    {
+      "id": "E6",
+      "uid": "U12",
+      "url": "https://raw.githubusercontent.com/CodifyIQ/langgraph-checkpoint-postgres-pg8000/main/README.md",
+      "title": "CodifyIQ/langgraph-checkpoint-postgres-pg8000",
+      "quote": "A PostgreSQL checkpointer implementation for [LangGraph](https://github.com/langchain-ai/langgraph) using the [pg8000](https://codeberg.org/tlocke/pg8000) database driver.",
+      "line": 7,
+      "offset": 459,
+      "content_hash": "408264b96651a1ae872b931b8dbf8a643b11bd6ba4f33bf57e2959147718eab4",
+      "runtime": "Python",
+      "store": "PostgreSQL",
+      "route": "cache extraction"
+    }
+  ],
+  "queries": [
+    "LangGraph checkpoint persistence storage",
+    "langgraph checkpointer postgres sqlite persistence",
+    "langgraph checkpoint storage backend",
+    "langgraph-checkpoint-postgres",
+    "langchain-ai langgraph-checkpoint-postgres"
+  ],
+  "skipped_queries": [
+    "langgraph checkpointer postgres"
+  ],
+  "queue": [
+    {
+      "id": "U1",
+      "title": "hzhangse-ai-agent/langgraph-api-redis",
+      "url": "https://raw.githubusercontent.com/hzhangse-ai-agent/langgraph-api-redis/main/README.md",
+      "status": "done",
+      "hash": "f7e8409d3d88a4320693494f9f78e8793d8d827b93eb35a0d2cc2be2d98e2a20",
+      "query": "LangGraph checkpoint persistence storage"
+    },
+    {
+      "id": "U2",
+      "title": "schwabauerbriantomas-gif/langchain-agent-dos-lab",
+      "url": "https://raw.githubusercontent.com/schwabauerbriantomas-gif/langchain-agent-dos-lab/main/README.md",
+      "status": "done",
+      "hash": "124d9b806f78b1f7dbc405619b5d69cc7fb4e020a35f886a923e7363da60e460",
+      "query": "LangGraph checkpoint persistence storage"
+    },
+    {
+      "id": "U3",
+      "title": "M-Hasan-Code/AI-Agent-GitHub-Backend",
+      "url": "https://raw.githubusercontent.com/M-Hasan-Code/AI-Agent-GitHub-Backend/main/README.md",
+      "status": "done",
+      "hash": "4674041d53d903eb4aaede4bb3456d30c20528c1785fadcfebf43b02a390d90a",
+      "query": "langgraph checkpoint storage backend"
+    },
+    {
+      "id": "U4",
+      "title": "piyushrajtiwari/mainchatbot-backend",
+      "url": "https://raw.githubusercontent.com/piyushrajtiwari/mainchatbot-backend/main/README.md",
+      "status": "done",
+      "hash": "4d62fc0f7bb23a6b530ef18fa097aa179a6ad90356a10c720ab237807d64d0f1",
+      "query": "langgraph checkpoint storage backend"
+    },
+    {
+      "id": "U5",
+      "title": "hosseinabadii/LangGraph-RAG-Agent",
+      "url": "https://raw.githubusercontent.com/hosseinabadii/LangGraph-RAG-Agent/main/README.md",
+      "status": "done",
+      "hash": "2bb61232b976b3287859dc9b63aad7ae93c5172068ad84dcfc7b6357b9a4a016",
+      "query": "langgraph-checkpoint-postgres"
+    },
+    {
+      "id": "U6",
+      "title": "baudm/langgraph-checkpoint-postgres",
+      "url": "https://raw.githubusercontent.com/baudm/langgraph-checkpoint-postgres/main/README.md",
+      "status": "error",
+      "hash": null,
+      "query": "langgraph-checkpoint-postgres"
+    },
+    {
+      "id": "U7",
+      "title": "SerezhaGRig/langgraph-postgres-checkpointer",
+      "url": "https://raw.githubusercontent.com/SerezhaGRig/langgraph-postgres-checkpointer/main/README.md",
+      "status": "done",
+      "hash": "02c61eb0792dd87c17698d188cc8a24b35a6cf1d9f6b72376b394ef05100aa69",
+      "query": "langgraph-checkpoint-postgres"
+    },
+    {
+      "id": "U8",
+      "title": "WilliamPeralta/langgraph-checkpoint-postgres",
+      "url": "https://raw.githubusercontent.com/WilliamPeralta/langgraph-checkpoint-postgres/main/README.md",
+      "status": "done",
+      "hash": "0e6ff62bbfced43ccdfa1bde8787bf6d8ed5267551684ccce638208c99928a76",
+      "query": "langgraph-checkpoint-postgres"
+    },
+    {
+      "id": "U9",
+      "title": "Mav-LV/langgraph-postgres-checkpointer",
+      "url": "https://raw.githubusercontent.com/Mav-LV/langgraph-postgres-checkpointer/main/README.md",
+      "status": "error",
+      "hash": null,
+      "query": "langgraph-checkpoint-postgres"
+    },
+    {
+      "id": "U10",
+      "title": "Akshay-3210/langgraph-postgres-checkpoint-demo",
+      "url": "https://raw.githubusercontent.com/Akshay-3210/langgraph-postgres-checkpoint-demo/main/README.md",
+      "status": "done",
+      "hash": "4b1f500e52808b2ff937212880556a09956414567ad0fe2a6e76f0d1af0e0f57",
+      "query": "langgraph-checkpoint-postgres"
+    },
+    {
+      "id": "U11",
+      "title": "manuelbomi/LangGraph-based-Research-Report-Assistant",
+      "url": "https://raw.githubusercontent.com/manuelbomi/LangGraph-based-Research-Report-Assistant/main/README.md",
+      "status": "pending",
+      "hash": null,
+      "query": "langgraph-checkpoint-postgres"
+    },
+    {
+      "id": "U12",
+      "title": "CodifyIQ/langgraph-checkpoint-postgres-pg8000",
+      "url": "https://raw.githubusercontent.com/CodifyIQ/langgraph-checkpoint-postgres-pg8000/main/README.md",
+      "status": "done",
+      "hash": "408264b96651a1ae872b931b8dbf8a643b11bd6ba4f33bf57e2959147718eab4",
+      "query": "langgraph-checkpoint-postgres"
+    }
+  ]
+}

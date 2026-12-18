@@ -1,0 +1,86 @@
+{
+  "reports": [
+    {
+      "report_id": "topics-55a03a248e6563d386",
+      "period": "itmo-l4-rehearse1-limit",
+      "started": "2026-12-18T19:02:16.103151+00:00",
+      "path": "data/_reports/topics-55a03a248e6563d386.md",
+      "hash": "19f5acf75caa9e68e47dc61c3449120e6656b3560748b8fd14d69016d54dec67",
+      "status": "partial",
+      "checked": 1,
+      "total": 3,
+      "topics": 1,
+      "task_id": "nav-period-e06c86f399461846034e5a3b",
+      "kind": "topic_report"
+    },
+    {
+      "report_id": "topics-3c70d4002abdd25ea0",
+      "period": "itmo-l4-rehearse1-topics-period-2026-12-18T19:02:24Z",
+      "started": "2026-12-18T19:02:24.054201+00:00",
+      "path": "data/_reports/topics-3c70d4002abdd25ea0.md",
+      "hash": "ea1f6a7cbbbd40483149dd1dd1bc9da0929eb41ce31e6d2af4c0fdd0e8c7de81",
+      "status": "complete",
+      "checked": 3,
+      "total": 3,
+      "topics": 2,
+      "task_id": "nav-period-d77327e3249fad771afafd72",
+      "kind": "topic_report"
+    },
+    {
+      "report_id": "topics-9490da0fb74ae1dd9f",
+      "period": "itmo-l4-rehearse1-topics-period-2026-12-18T19:02:48Z",
+      "started": "2026-12-18T19:02:48.056543+00:00",
+      "path": "data/_reports/topics-9490da0fb74ae1dd9f.md",
+      "hash": "4d09480b424708089ccf9ff6cda704c4843e0e9907849ecb1a929a741e4672e4",
+      "status": "complete",
+      "checked": 4,
+      "total": 4,
+      "topics": 3,
+      "task_id": "nav-period-19f9153289bb36498533fb6c",
+      "kind": "topic_report"
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "9e7799ae-c24f-47bf-b94a-1e40af638ef5",
+      "current_path": "data/energy/solar.md",
+      "title": "Solar microgrids",
+      "content_hash": "1bc543aeaf2b65a55267bd40178d7a8081cb5e8646c93bd8da829e8ab6a49485",
+      "category": "energy",
+      "l1": "9e7799ae-c24f-47bf-b94a-1e40af638ef5",
+      "fragments": 3
+    },
+    {
+      "document_id": "a64e2887-85b8-4c95-ab3a-e05ed1a292b9",
+      "current_path": "data/retrieval/phrases.md",
+      "title": "Exact phrase lookup",
+      "content_hash": "136d0469c4939201ac9886f2b60dec4a12c825a24b805ded004935ffb5913386",
+      "category": "retrieval",
+      "l1": "a64e2887-85b8-4c95-ab3a-e05ed1a292b9",
+      "fragments": 3
+    },
+    {
+      "document_id": "6841032a-4d04-487d-9dbc-0a4ef3dcf561",
+      "current_path": "data/storage/restoration.md",
+      "title": "Restore drills",
+      "content_hash": "f0e1797ab94f73146eaa29544d38c8d7cd96612376e93333197bc9eb3ac95b9d",
+      "category": "storage",
+      "l1": "6841032a-4d04-487d-9dbc-0a4ef3dcf561",
+      "fragments": 3
+    },
+    {
+      "document_id": "47e71d52-4b5f-46ec-85b8-086f7e8c3840",
+      "current_path": "data/storage/snapshots.md",
+      "title": "Snapshot retention",
+      "content_hash": "136260d82aacdee96fac735e37e75d43ba8b0d2a3cfbd5c85ea0d1f2ce19a7fa",
+      "category": "storage",
+      "l1": "47e71d52-4b5f-46ec-85b8-086f7e8c3840",
+      "fragments": 3
+    }
+  ],
+  "counts": {
+    "documents": 4,
+    "fragments": 12
+  },
+  "latest": "topics-9490da0fb74ae1dd9f"
+}

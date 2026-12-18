@@ -1,0 +1,463 @@
+{
+  "status": "complete",
+  "covered": [
+    "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+    "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+    "b14ee034-d07f-479d-9274-aa17db24dcc7",
+    "ac232a6b-7873-4972-acc0-58ee4e571348",
+    "d0d7cd62-d729-46d9-babf-0741147ff536",
+    "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+    "1129442b-c617-48a8-ad1c-595e04e12fff",
+    "f6a18719-7664-42e4-b84a-7f2f4993392e"
+  ],
+  "uncovered": {},
+  "checked": 48,
+  "total": 48,
+  "cursors": {
+    "L1-grep": null,
+    "L1-fulltext": null,
+    "L2-grep": null,
+    "L2-fulltext": null,
+    "1ee4883c-6bb0-4a29-900f-d0f330991c54": null,
+    "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1": null,
+    "b14ee034-d07f-479d-9274-aa17db24dcc7": null,
+    "ac232a6b-7873-4972-acc0-58ee4e571348": null,
+    "d0d7cd62-d729-46d9-babf-0741147ff536": null,
+    "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2": null,
+    "1129442b-c617-48a8-ad1c-595e04e12fff": null,
+    "f6a18719-7664-42e4-b84a-7f2f4993392e": null
+  },
+  "errors": [],
+  "scope_frozen": true,
+  "visited": [
+    {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+      "start_line": 11,
+      "end_line": 12
+    },
+    {
+      "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+      "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+      "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+      "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+      "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+      "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+      "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0006",
+      "start_line": 11,
+      "end_line": 12
+    },
+    {
+      "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+      "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+      "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+      "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+      "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+      "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+      "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0006",
+      "start_line": 11,
+      "end_line": 12
+    },
+    {
+      "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+      "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+      "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+      "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+      "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+      "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+      "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0006",
+      "start_line": 11,
+      "end_line": 12
+    },
+    {
+      "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+      "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+      "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+      "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+      "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+      "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+      "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0006",
+      "start_line": 11,
+      "end_line": 12
+    },
+    {
+      "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+      "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+      "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+      "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+      "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+      "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+      "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0006",
+      "start_line": 11,
+      "end_line": 12
+    },
+    {
+      "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+      "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+      "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+      "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+      "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+      "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+      "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0006",
+      "start_line": 11,
+      "end_line": 12
+    },
+    {
+      "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+      "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0001",
+      "start_line": 1,
+      "end_line": 2
+    },
+    {
+      "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+      "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0002",
+      "start_line": 3,
+      "end_line": 4
+    },
+    {
+      "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+      "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0003",
+      "start_line": 5,
+      "end_line": 6
+    },
+    {
+      "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+      "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0004",
+      "start_line": 7,
+      "end_line": 8
+    },
+    {
+      "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+      "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0005",
+      "start_line": 9,
+      "end_line": 10
+    },
+    {
+      "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+      "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0006",
+      "start_line": 11,
+      "end_line": 12
+    }
+  ],
+  "mentions": [
+    {
+      "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+      "fragment_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R01 — Expired snapshots cannot restore older edits."
+    },
+    {
+      "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+      "fragment_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R02 — A missing log segment leaves a gap during replay."
+    },
+    {
+      "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+      "fragment_id": "b14ee034-d07f-479d-9274-aa17db24dcc7:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R03 — A delayed replica can expose stale state."
+    },
+    {
+      "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+      "fragment_id": "ac232a6b-7873-4972-acc0-58ee4e571348:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R04 — Deleting a shared object breaks its remaining references."
+    },
+    {
+      "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+      "fragment_id": "d0d7cd62-d729-46d9-babf-0741147ff536:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R05 — Long transactions can delay concurrent writers."
+    },
+    {
+      "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+      "fragment_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R06 — One corrupt delta can invalidate later recovery points."
+    },
+    {
+      "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+      "fragment_id": "1129442b-c617-48a8-ad1c-595e04e12fff:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R07 — An expired lease can let two workers attempt the same update."
+    },
+    {
+      "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+      "fragment_id": "f6a18719-7664-42e4-b84a-7f2f4993392e:0006",
+      "start_line": 12,
+      "end_line": 12,
+      "column": 1,
+      "text": "LIMIT-R08 — An unchecked archive may conceal a damaged snapshot."
+    }
+  ],
+  "pages": {
+    "L1-grep": [
+      {
+        "offset": 0,
+        "total": 0,
+        "artifact": "4f53cda18c2baa0c0354bb5f"
+      }
+    ],
+    "L1-fulltext": [
+      {
+        "offset": 0,
+        "total": 8,
+        "artifact": "06f11502354e8d4f94e9a49f"
+      },
+      {
+        "offset": 2,
+        "total": 8,
+        "artifact": "d1ba0298850e1b0d481a9adb"
+      },
+      {
+        "offset": 4,
+        "total": 8,
+        "artifact": "d68e47b6fe488a3188e4473d"
+      },
+      {
+        "offset": 6,
+        "total": 8,
+        "artifact": "ea7b5261f0068b7bda77c081"
+      }
+    ],
+    "L2-grep": [
+      {
+        "offset": 0,
+        "total": 8,
+        "artifact": "93474edbb5cb479dbcb6510c"
+      },
+      {
+        "offset": 2,
+        "total": 8,
+        "artifact": "776f7bd8b4537991574a99cd"
+      },
+      {
+        "offset": 4,
+        "total": 8,
+        "artifact": "a14c28089fbe5eceb4bb93f6"
+      },
+      {
+        "offset": 6,
+        "total": 8,
+        "artifact": "4d3b3c32334ef16eab1bd863"
+      }
+    ],
+    "L2-fulltext": [
+      {
+        "offset": 0,
+        "total": 8,
+        "artifact": "7444f1af4e3bbff2092ae8fa"
+      },
+      {
+        "offset": 2,
+        "total": 8,
+        "artifact": "38af03848da1b2cff23deb78"
+      },
+      {
+        "offset": 4,
+        "total": 8,
+        "artifact": "d94c4f01008e75ce5be8b9e9"
+      },
+      {
+        "offset": 6,
+        "total": 8,
+        "artifact": "000f7b0e3e9ee90c294855c8"
+      }
+    ]
+  }
+}

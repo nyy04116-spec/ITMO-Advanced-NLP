@@ -1,0 +1,36 @@
+{
+  "course-a6bd6ba-local": {
+    "status": "paused",
+    "reason": "Incomplete report output",
+    "usage": {
+      "tokens": 53286,
+      "steps": 16,
+      "tools": 15,
+      "http": 0,
+      "searches": 0,
+      "bytes": 0,
+      "compactions": 5,
+      "peak": 11870,
+      "elapsed": 72.17199999999866,
+      "restarts": 2
+    },
+    "actual_window": null
+  },
+  "course-a6bd6ba-web": {
+    "status": "paused",
+    "reason": "Incomplete report output",
+    "usage": {
+      "tokens": 72470,
+      "steps": 22,
+      "tools": 32,
+      "http": 11,
+      "searches": 5,
+      "bytes": 123088,
+      "compactions": 13,
+      "peak": 11992,
+      "elapsed": 104.06199999999808,
+      "restarts": 1
+    },
+    "actual_window": null
+  }
+}

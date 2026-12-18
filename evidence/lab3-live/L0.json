@@ -1,0 +1,407 @@
+[
+  {
+    "document_id": "84addaca-0ba5-4c33-a07a-72a61ac7f4cc",
+    "current_path": "data/agents/log.txt",
+    "title": "An agent must pair every tool result with its original tool call ID.",
+    "content_hash": "e2e26faf8f460c6c172ef7133b8235b42fc817253c9a134f6428edc2eb62d255",
+    "category": "agents",
+    "l1": "84addaca-0ba5-4c33-a07a-72a61ac7f4cc",
+    "fragments": 1
+  },
+  {
+    "document_id": "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b",
+    "current_path": "data/agents/notes.md",
+    "title": "Agent memory",
+    "content_hash": "dca3d3cbf619129b3c0c5f1dbd66f4c29408b677bc42c4fd4f4e517dc70ba52c",
+    "category": "agents",
+    "l1": "2b6f8bcf-ffe1-4cf4-8d03-c6b2b3431b0b",
+    "fragments": 1
+  },
+  {
+    "document_id": "7b6158d6-30db-4cac-8af9-070bda166bd7",
+    "current_path": "data/agents/plan.txt",
+    "title": "A ReAct agent uses tools and reads observations before choosing the next action.",
+    "content_hash": "ee4b2825a0f9d1dcbc2c92d7387f52c9becb8d90987df2cc70b4af681fcb58f4",
+    "category": "agents",
+    "l1": "7b6158d6-30db-4cac-8af9-070bda166bd7",
+    "fragments": 1
+  },
+  {
+    "document_id": "7e5f214b-8920-41fc-97a4-5fda6d274ccb",
+    "current_path": "data/courses/lexical.md",
+    "title": "Lexical search",
+    "content_hash": "7ff51c27e40c6d6f6455a7b81f27ef4e03875031ccd060e0cd81c83f221024e9",
+    "category": "courses",
+    "l1": "7e5f214b-8920-41fc-97a4-5fda6d274ccb",
+    "fragments": 1
+  },
+  {
+    "document_id": "db034c33-104c-443f-9274-bf02c17a9469",
+    "current_path": "data/courses/reading.md",
+    "title": "Search evaluation",
+    "content_hash": "edc5863ce11b7869c910c5eee3d3a5a064bd802a5d028b2191e2c5191f24d280",
+    "category": "courses",
+    "l1": "db034c33-104c-443f-9274-bf02c17a9469",
+    "fragments": 1
+  },
+  {
+    "document_id": "cf55f794-361a-48a2-9f1f-a8903326512f",
+    "current_path": "data/evaluation/card-03.md",
+    "title": "Recall measurement (EV-01)",
+    "content_hash": "37a84eeb35830578115701b430af532d2ab3e08560ebeaf96078f732c97d82e8",
+    "category": "evaluation",
+    "l1": "cf55f794-361a-48a2-9f1f-a8903326512f",
+    "fragments": 6
+  },
+  {
+    "document_id": "16ec6819-0851-4efe-8ced-175446538849",
+    "current_path": "data/evaluation/card-07.md",
+    "title": "Precision sampling (EV-02)",
+    "content_hash": "72eae758c95996e5e3bb7812b54c76606dbb11f400f06683b35a5c24a483f7f7",
+    "category": "evaluation",
+    "l1": "16ec6819-0851-4efe-8ced-175446538849",
+    "fragments": 6
+  },
+  {
+    "document_id": "5622d177-f20b-49e1-aaed-86844033db52",
+    "current_path": "data/evaluation/card-11.md",
+    "title": "Blind review (EV-03)",
+    "content_hash": "4b9d616e277c7ae89e7b3f92aec9208131574193c3e66beb29df46e5e2817d9b",
+    "category": "evaluation",
+    "l1": "5622d177-f20b-49e1-aaed-86844033db52",
+    "fragments": 6
+  },
+  {
+    "document_id": "211f7745-65e0-47cc-bed4-87c1359fecd9",
+    "current_path": "data/evaluation/card-15.md",
+    "title": "Annotation agreement (EV-04)",
+    "content_hash": "1c5e7cdc66da13e7947becae2b9ff2a11932b5d3acc59b0af75abdd7c4a5ac5f",
+    "category": "evaluation",
+    "l1": "211f7745-65e0-47cc-bed4-87c1359fecd9",
+    "fragments": 6
+  },
+  {
+    "document_id": "59fcbc44-5db0-490c-98df-00f9c4f99956",
+    "current_path": "data/evaluation/card-19.md",
+    "title": "Evaluation leakage (EV-05)",
+    "content_hash": "6c94d5dc592047aa000ea05c77d363aeab52b8e9a6c71d8b3a2be12524d47396",
+    "category": "evaluation",
+    "l1": "59fcbc44-5db0-490c-98df-00f9c4f99956",
+    "fragments": 6
+  },
+  {
+    "document_id": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1",
+    "current_path": "data/evaluation/card-23.md",
+    "title": "Citation audit (EV-06)",
+    "content_hash": "77a0da95b1065f4bd8975c1c0bbd1472895aa53fe13d49724162d4fc63c9f48b",
+    "category": "evaluation",
+    "l1": "72085b98-8c99-47d8-90be-b5a4ecf5b3b1",
+    "fragments": 6
+  },
+  {
+    "document_id": "689df082-0d4b-4061-af65-d108bf4717c5",
+    "current_path": "data/evaluation/card-27.md",
+    "title": "Latency percentiles (EV-07)",
+    "content_hash": "22eb07e8712006547941c112a1aaf4268abe22af6c432ff6c3ba886de543c9d2",
+    "category": "evaluation",
+    "l1": "689df082-0d4b-4061-af65-d108bf4717c5",
+    "fragments": 6
+  },
+  {
+    "document_id": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436",
+    "current_path": "data/evaluation/card-31.md",
+    "title": "Calibration (EV-08)",
+    "content_hash": "4c67d51e9365f1add177e290f83a3cf2450a78503d214eb14dc1ea51b3b52e55",
+    "category": "evaluation",
+    "l1": "b9d0b5cd-3c72-44b2-b9ed-19798ac93436",
+    "fragments": 6
+  },
+  {
+    "document_id": "01fee671-4bec-4a67-81b7-69ab858e56e0",
+    "current_path": "data/orchestration/card-04.md",
+    "title": "Retry policy (WF-01)",
+    "content_hash": "480bdda0005b60c0aa3b63b07ce1a9c27ad78c3f9a8fef9effc70912664ffeb8",
+    "category": "orchestration",
+    "l1": "01fee671-4bec-4a67-81b7-69ab858e56e0",
+    "fragments": 6
+  },
+  {
+    "document_id": "b945a270-7f41-48a7-b4b7-36c12b1969fa",
+    "current_path": "data/orchestration/card-08.md",
+    "title": "Worker recovery (WF-02)",
+    "content_hash": "a53961a85bfea2d938884a1dbd79626d9081058962132cd8935c4776db5a1349",
+    "category": "orchestration",
+    "l1": "b945a270-7f41-48a7-b4b7-36c12b1969fa",
+    "fragments": 6
+  },
+  {
+    "document_id": "c513296b-cb24-4332-94d1-e667279c0f47",
+    "current_path": "data/orchestration/card-12.md",
+    "title": "Task cancellation (WF-03)",
+    "content_hash": "93d28ee12ca79b1a194e74efa5f5b236583d0eb58cf215da6c103ec08c68d23f",
+    "category": "orchestration",
+    "l1": "c513296b-cb24-4332-94d1-e667279c0f47",
+    "fragments": 6
+  },
+  {
+    "document_id": "faa3fe05-4663-482b-a225-3080d6de0b7d",
+    "current_path": "data/orchestration/card-16.md",
+    "title": "Schedule overlap (WF-04)",
+    "content_hash": "f18a1bd50d36b5de892b3da73ff6b94a5c9e499636b6f05b9e70ac41abcd5892",
+    "category": "orchestration",
+    "l1": "faa3fe05-4663-482b-a225-3080d6de0b7d",
+    "fragments": 6
+  },
+  {
+    "document_id": "a59185cb-6e17-4e5b-af23-afba32289865",
+    "current_path": "data/orchestration/card-20.md",
+    "title": "Progress heartbeat (WF-05)",
+    "content_hash": "8e671e6550cb41e90265cd70a2562a101ffe6ac130c4427256e154514855e1c5",
+    "category": "orchestration",
+    "l1": "a59185cb-6e17-4e5b-af23-afba32289865",
+    "fragments": 6
+  },
+  {
+    "document_id": "3a998239-2259-4b52-87c0-b250fbbb49ca",
+    "current_path": "data/orchestration/card-24.md",
+    "title": "Work queues (WF-06)",
+    "content_hash": "ca0795e40e382f1e8a1d1a49f3cc577d7e1f32d57abae28c03dfe94ac12de2ce",
+    "category": "orchestration",
+    "l1": "3a998239-2259-4b52-87c0-b250fbbb49ca",
+    "fragments": 6
+  },
+  {
+    "document_id": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f",
+    "current_path": "data/orchestration/card-28.md",
+    "title": "Child budgets (WF-07)",
+    "content_hash": "eb939a0d8c2d40f7768030bc0e6c1c99d8e0b5f54645979d19af6f965be65b4e",
+    "category": "orchestration",
+    "l1": "d1fd231c-6f5f-4ff5-b2e9-80beac63ad9f",
+    "fragments": 6
+  },
+  {
+    "document_id": "b30b52c2-9862-4469-9219-0cc38cf3040f",
+    "current_path": "data/orchestration/card-32.md",
+    "title": "Idempotent publication (WF-08)",
+    "content_hash": "e720ce96704f52e18d846f0201b8636176e5f96c86cccf352dcef5cfc57099e8",
+    "category": "orchestration",
+    "l1": "b30b52c2-9862-4469-9219-0cc38cf3040f",
+    "fragments": 6
+  },
+  {
+    "document_id": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff",
+    "current_path": "data/orchestration/extra-2.md",
+    "title": "Workflow replay (NEW-02)",
+    "content_hash": "9125594383081b8a09af19e6f9746a56f5dfcb6e0c6a8f4ce17054dbfa05806f",
+    "category": "orchestration",
+    "l1": "8e2fe580-f32a-4b5b-bbb8-d7c01b1188ff",
+    "fragments": 6
+  },
+  {
+    "document_id": "346da3f9-9cd9-491d-8c34-5c6b82599e94",
+    "current_path": "data/retrieval/card-02.md",
+    "title": "Exact phrase lookup (IR-01)",
+    "content_hash": "21d450aafbc7400d249f2acf8ca34a25568f4fe8ed3b780db30c4f0127cd6203",
+    "category": "retrieval",
+    "l1": "346da3f9-9cd9-491d-8c34-5c6b82599e94",
+    "fragments": 6
+  },
+  {
+    "document_id": "8ff2cf99-815c-4330-920b-13972872e4c0",
+    "current_path": "data/retrieval/card-06.md",
+    "title": "Dense retrieval (IR-02)",
+    "content_hash": "30df6f279f001b4d082d2c86b3acb4fabf54eb91dacbc0317828f6347f6ca817",
+    "category": "retrieval",
+    "l1": "8ff2cf99-815c-4330-920b-13972872e4c0",
+    "fragments": 6
+  },
+  {
+    "document_id": "de297149-9945-4c91-9fda-00341867faa4",
+    "current_path": "data/retrieval/card-10.md",
+    "title": "BM25 ranking (IR-03)",
+    "content_hash": "432fa3b83842f51da6780eb9699cca34c7b3731ed1cb7d29925b5e1d84effe09",
+    "category": "retrieval",
+    "l1": "de297149-9945-4c91-9fda-00341867faa4",
+    "fragments": 6
+  },
+  {
+    "document_id": "93ac0927-e39b-4400-ba38-8de5237fa299",
+    "current_path": "data/retrieval/card-14.md",
+    "title": "Reciprocal rank fusion (IR-04)",
+    "content_hash": "d8b750b3029ce513f956713a84e4298bc0968d19a316d4fa1f1a3b10c612bcaf",
+    "category": "retrieval",
+    "l1": "93ac0927-e39b-4400-ba38-8de5237fa299",
+    "fragments": 6
+  },
+  {
+    "document_id": "1c7a8780-588f-4b9e-a339-1495b31b8e19",
+    "current_path": "data/retrieval/card-18.md",
+    "title": "Passage boundaries (IR-05)",
+    "content_hash": "3beccbb25deaf429f4af2ec0c64c04cd6b11f396de58aae034bdf7be30a137e4",
+    "category": "retrieval",
+    "l1": "1c7a8780-588f-4b9e-a339-1495b31b8e19",
+    "fragments": 6
+  },
+  {
+    "document_id": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf",
+    "current_path": "data/retrieval/card-22.md",
+    "title": "Reranking (IR-06)",
+    "content_hash": "851f5cf84a5d6ca02acd76c9d5c71b4867611f64f3f308dd9814c4ff27ad3ece",
+    "category": "retrieval",
+    "l1": "24e0dc53-f2d5-4b62-b6a8-6f42a04ccccf",
+    "fragments": 6
+  },
+  {
+    "document_id": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5",
+    "current_path": "data/retrieval/card-26.md",
+    "title": "Literal scans (IR-07)",
+    "content_hash": "317231b45defad651e69fffdee168e5fc3a0e573d09d7088692f32315f8636bf",
+    "category": "retrieval",
+    "l1": "ccf29bd0-09f3-485e-ac1f-6ad4492c27b5",
+    "fragments": 6
+  },
+  {
+    "document_id": "bcf3b566-ea50-42c9-9638-6931de041e7c",
+    "current_path": "data/retrieval/card-30.md",
+    "title": "Query expansion (IR-08)",
+    "content_hash": "73e9e7ee4ecf2d0bb9c68304cffaaeaecbb67a57d7d8ac7b198124e58a75b9bc",
+    "category": "retrieval",
+    "l1": "bcf3b566-ea50-42c9-9638-6931de041e7c",
+    "fragments": 6
+  },
+  {
+    "document_id": "304fb134-6f76-418e-9901-3ace61731e96",
+    "current_path": "data/retrieval/extra-1.md",
+    "title": "Bilingual retrieval (NEW-01)",
+    "content_hash": "58e4df7f5776e84c18daf7b59af1d67c305344212742e08d53793bd2f6cad9f9",
+    "category": "retrieval",
+    "l1": "304fb134-6f76-418e-9901-3ace61731e96",
+    "fragments": 6
+  },
+  {
+    "document_id": "4cb9828b-cc8d-4dbb-9929-9df5c5463505",
+    "current_path": "data/search/brief.txt",
+    "title": "Vector search ranks embeddings by similarity.",
+    "content_hash": "bbe8b79a5e730420eb8dcab0c542c01999e24995d370329cf4f9d1622f26c8e3",
+    "category": "search",
+    "l1": "4cb9828b-cc8d-4dbb-9929-9df5c5463505",
+    "fragments": 1
+  },
+  {
+    "document_id": "705d2875-9cf9-4821-9735-68669f1f179b",
+    "current_path": "data/search/card.md",
+    "title": "Search",
+    "content_hash": "009e8ac3433034aa20e7ee66f996921de86f4fa41dbe67530497dff2f506638d",
+    "category": "search",
+    "l1": "705d2875-9cf9-4821-9735-68669f1f179b",
+    "fragments": 1
+  },
+  {
+    "document_id": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+    "current_path": "data/storage/card-01.md",
+    "title": "Snapshot retention (ST-01)",
+    "content_hash": "6aa5aef4db82b5485519ca3cf0ecd6d62104ad776e49a99c69a814c31cfe45f8",
+    "category": "storage",
+    "l1": "1ee4883c-6bb0-4a29-900f-d0f330991c54",
+    "fragments": 6
+  },
+  {
+    "document_id": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+    "current_path": "data/storage/card-05.md",
+    "title": "Write-ahead logging (ST-02)",
+    "content_hash": "34c76c365a949503d5d69ef0d92b6b786b89f8a8e72b9c794443fe9acdeeee52",
+    "category": "storage",
+    "l1": "9903f64f-9dac-4dd4-af4a-1ab683a9f0c1",
+    "fragments": 6
+  },
+  {
+    "document_id": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+    "current_path": "data/storage/card-09.md",
+    "title": "Replica lag (ST-03)",
+    "content_hash": "add4cabea604f6c86b1cf175ca41ef36b1ecee353b28f25a0868113427489157",
+    "category": "storage",
+    "l1": "b14ee034-d07f-479d-9274-aa17db24dcc7",
+    "fragments": 6
+  },
+  {
+    "document_id": "ac232a6b-7873-4972-acc0-58ee4e571348",
+    "current_path": "data/storage/card-13.md",
+    "title": "Object archives (ST-04)",
+    "content_hash": "a7ebdd850239b4bd7c4f0f75afdf1ddcaba73e3163fc8818a7811addbe3d7525",
+    "category": "storage",
+    "l1": "ac232a6b-7873-4972-acc0-58ee4e571348",
+    "fragments": 6
+  },
+  {
+    "document_id": "d0d7cd62-d729-46d9-babf-0741147ff536",
+    "current_path": "data/storage/card-17.md",
+    "title": "Relational checkpoints (ST-05)",
+    "content_hash": "133bf532e36657fb3b8595d1514e206a784977089b717db989a37583de758c2e",
+    "category": "storage",
+    "l1": "d0d7cd62-d729-46d9-babf-0741147ff536",
+    "fragments": 6
+  },
+  {
+    "document_id": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+    "current_path": "data/storage/card-21.md",
+    "title": "Incremental backups (ST-06)",
+    "content_hash": "3b422f98382d99e4417596d1b5642a869630e02de2b13fa3ed3cc938c649eb65",
+    "category": "storage",
+    "l1": "efd1cf44-2d99-4b0b-a4b5-c84e219fcdd2",
+    "fragments": 6
+  },
+  {
+    "document_id": "1129442b-c617-48a8-ad1c-595e04e12fff",
+    "current_path": "data/storage/card-25.md",
+    "title": "Lease renewal (ST-07)",
+    "content_hash": "66e825814b30ff0de94122aa17940ec8bdc4c022bd9fec554a98786b172d4a20",
+    "category": "storage",
+    "l1": "1129442b-c617-48a8-ad1c-595e04e12fff",
+    "fragments": 6
+  },
+  {
+    "document_id": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+    "current_path": "data/storage/card-29.md",
+    "title": "Restore drills (ST-08)",
+    "content_hash": "40e59af264ca6d992ce00e8378ff7ebfd5a73b990ba90db1d2d50b18ab8b4e1f",
+    "category": "storage",
+    "l1": "f6a18719-7664-42e4-b84a-7f2f4993392e",
+    "fragments": 6
+  },
+  {
+    "document_id": "65ab82b9-ad9a-4f8a-bf07-f443aedd918c",
+    "current_path": "data/workflows/handout.md",
+    "title": "Workflow reliability",
+    "content_hash": "48d121029e5eaf97249358bea59ef4b62966a344860f7f830cea2a0ce41f74b2",
+    "category": "workflows",
+    "l1": "65ab82b9-ad9a-4f8a-bf07-f443aedd918c",
+    "fragments": 1
+  },
+  {
+    "document_id": "d06e2f8e-abf7-498a-981d-a425a9bc151a",
+    "current_path": "data/workflows/meeting.txt",
+    "title": "Workflow workers poll a task queue.",
+    "content_hash": "525517ebd7365b856639d5b6cd1e7894fcea84d4b1d65fcb63cb3fe78a57144d",
+    "category": "workflows",
+    "l1": "d06e2f8e-abf7-498a-981d-a425a9bc151a",
+    "fragments": 1
+  },
+  {
+    "document_id": "4ccfed4f-7e13-4e52-ad06-6c3689947757",
+    "current_path": "data/workflows/mixed.md",
+    "title": "Search or workflows?",
+    "content_hash": "f571eb174343366b62336cc301d219c13117180000eac1bd57ff2e459b1511eb",
+    "category": "workflows",
+    "l1": "4ccfed4f-7e13-4e52-ad06-6c3689947757",
+    "fragments": 1
+  },
+  {
+    "document_id": "93b2a196-f3dd-4832-b419-5af0793163ff",
+    "current_path": "data/workflows/reminder.txt",
+    "title": "Workflow timeouts stop retries from continuing indefinitely.",
+    "content_hash": "34120843b6c844f44ef9ee156873738f61cb6ea5a52bde128a2809f372727ce8",
+    "category": "workflows",
+    "l1": "93b2a196-f3dd-4832-b419-5af0793163ff",
+    "fragments": 1
+  }
+]
