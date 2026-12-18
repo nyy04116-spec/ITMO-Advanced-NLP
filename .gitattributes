@@ -3,3 +3,6 @@
 fixtures/** -text
 evidence/scripted/workspace/data/** -text
 evidence/live/workspace/data/** -text
+evidence/lab2-fixture/local/workspace/data/** -text
+evidence/lab4-live/data/** -text
+evidence/lab4-fixture/data/** -text
