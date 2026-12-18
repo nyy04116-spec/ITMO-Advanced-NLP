@@ -55,7 +55,8 @@ class Workspace:
         p = self.path(d["current_path"])
         if digest(p) != d["content_hash"]:
             raise ValueError("Source changed")
-        return d, self.read(d["current_path"]).splitlines()
+        # Source verification runs inside the server. The agent receives only a range.
+        return d, p.read_text(encoding="utf-8").splitlines()
 
     def read(self, path):
         p = self.path(path)
@@ -117,7 +118,9 @@ class Workspace:
             raise ValueError("Move input or data files into data only")
         if b.exists():
             raise FileExistsError("Destination exists. Choose another name.")
-        text = self.read(source)
+        if a.stat().st_size > getattr(self, "move_limit", LIMIT):
+            raise ValueError("File exceeds move limit")
+        text = a.read_text(encoding="utf8")
         docs = self.documents()
         old = next((d for d in docs.values() if self.path(d["current_path"]) == a), None)
         d = dict(old) if old else dict(document_id=str(uuid.uuid4()), original_path=self.rel(a),

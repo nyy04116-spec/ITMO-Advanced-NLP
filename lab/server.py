@@ -41,6 +41,8 @@ def upsert_excerpts(document_id: str, start_line: int, end_line: int) -> dict:
     if not 1 <= start_line <= end_line <= len(lines):
         raise ValueError("Bad source range")
     text = "\n".join(lines[start_line - 1:end_line])
+    if len(text.encode("utf-8")) > 20480:
+        raise ValueError("Choose an excerpt up to 20 KiB")
     if not text.strip():
         raise ValueError("Empty excerpt")
     key = f"{document_id}:{d['content_hash']}:{start_line}:{end_line}"

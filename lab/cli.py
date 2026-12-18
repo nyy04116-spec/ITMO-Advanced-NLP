@@ -14,9 +14,13 @@ from .tools import bridge, bindings, prompt
 from .qwen import MODEL, URL, credentials
 
 
+def build_agent(model,tools,system=None,**options):
+    return create_agent(model=model,tools=tools,system_prompt=system or prompt(),**options)
+
+
 class Conversation:
     def __init__(self, model, tools, trace, label, limit=60):
-        self.graph = create_agent(model=model, tools=tools, system_prompt=prompt())
+        self.graph = build_agent(model, tools)
         self.history = []
         self.trace = Path(trace)
         self.trace.parent.mkdir(parents=True, exist_ok=True)

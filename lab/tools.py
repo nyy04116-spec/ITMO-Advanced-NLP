@@ -67,20 +67,23 @@ def fetch(url, timeout=5, validate=validate_url):
 
 
 @asynccontextmanager
-async def bridge(ws):
+async def bridge(ws, *, module="lab.server", expected=None):
     # Keep the Qwen key out of the child process.
     env = {k:os.environ[k] for k in ("ES_URL", "ES_INDEX", "TMP", "TEMP", "PYTHONUTF8")
            if k in os.environ}
     env["LAB_ROOT"] = str(ws.root)
-    params = StdioServerParameters(command=sys.executable, args=["-m","lab.server"], env=env)
+    names=expected if expected is not None else EXPECTED
+    if "LAB3_MODEL_DIR" in os.environ:
+        env["LAB3_MODEL_DIR"]=os.environ["LAB3_MODEL_DIR"]
+    params = StdioServerParameters(command=sys.executable, args=["-m",module], env=env)
     async with AsyncExitStack() as stack:
         try:
             streams = await stack.enter_async_context(stdio_client(params))
             session = await stack.enter_async_context(ClientSession(*streams))
             await asyncio.wait_for(session.initialize(), 25)
             listing = await asyncio.wait_for(session.list_tools(), 10)
-            specs = {x.name:(x.description, x.inputSchema) for x in listing.tools if x.name in EXPECTED}
-            if set(specs) != EXPECTED:
+            specs = {x.name:(x.description, x.inputSchema) for x in listing.tools if x.name in names}
+            if set(specs) != names:
                 raise ValueError("Server missing tools")
         except Exception as e:
             print("MCP unavailable:", type(e).__name__, file=sys.stderr)
@@ -89,7 +92,7 @@ async def bridge(ws):
         async def rpc(name, args):
             if not session:
                 raise RuntimeError("MCP unavailable")
-            result = await asyncio.wait_for(session.call_tool(name, args), 20)
+            result = await asyncio.wait_for(session.call_tool(name, args), 60 if expected else 20)
             if result.isError:
                 raise RuntimeError(result.content[0].text[:350])
             return result.structuredContent or json.loads(result.content[0].text)
