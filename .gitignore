@@ -9,3 +9,6 @@ __pycache__/
 runs/
 .local/
 *.log
+/.lab2/
+/.models/
+/.temporal/
